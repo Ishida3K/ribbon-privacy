@@ -1,0 +1,4345 @@
+{
+  "1091500": {
+    "name": "Cyberpunk 2077",
+    "sections": [
+      {
+        "dlc": "Phantom Liberty",
+        "titles": [
+          "All The President's Men",
+          "Arachnophobia",
+          "Dirty Deeds",
+          "Easy come, easy go",
+          "Judgement Day",
+          "Relic Ruler",
+          "The APB is Not Enough",
+          "King of Cups",
+          "King of Pentacles",
+          "King of Swords",
+          "King of Wands",
+          "Spin Doctor",
+          "The Tower"
+        ]
+      }
+    ]
+  },
+  "1716740": {
+    "name": "Starfield",
+    "sections": [
+      {
+        "dlc": "Shattered Space",
+        "titles": [
+          "What Remains",
+          "The Promised, Broken",
+          "Zealous Overreach",
+          "Conflict in Conviction",
+          "Exhuming the Past",
+          "The Other Side",
+          "The Scaled Citadel",
+          "The Great Unknown",
+          "Facing Your Fears",
+          "Redemption Arc",
+          "Five of a Kind",
+          "Savior of the Promised"
+        ]
+      }
+    ]
+  },
+  "2515020": {
+    "name": "FINAL FANTASY XVI",
+    "sections": [
+      {
+        "dlc": "Echoes of the Fallen",
+        "titles": [
+          "Repercussion",
+          "A Crystal Darkly",
+          "The Only Way Is Up",
+          "OMG",
+          "Bit Fit",
+          "My Reward Is with Me"
+        ]
+      },
+      {
+        "dlc": "The Rising Tide",
+        "titles": [
+          "The Calm",
+          "Homecoming",
+          "Flow",
+          "Flood",
+          "Explain That",
+          "Thou Brakest the Head",
+          "Tideslinger",
+          "Supersoaker",
+          "Deus Ex",
+          "A Most Worthy Vessel",
+          "The End Can Wait",
+          "Still Breathing",
+          "Occasio Calva"
+        ]
+      }
+    ]
+  },
+  "2050650": {
+    "name": "Resident Evil 4",
+    "sections": [
+      {
+        "dlc": "Separate Ways",
+        "titles": [
+          "Giant Slayer",
+          "\"It\" Kept You Busy",
+          "Had Enough of Preachers",
+          "Capable Operative",
+          "Skilled Agent",
+          "The Perfect Mission",
+          "Ada the \"S+\"py"
+        ]
+      }
+    ]
+  },
+  "1196590": {
+    "name": "Resident Evil Village",
+    "sections": [
+      {
+        "dlc": "Winters' Expansion",
+        "titles": [
+          "Green Teen",
+          "Serene Teen",
+          "Supreme Teen",
+          "It's Starting to Grow on Me",
+          "Craftsmaster",
+          "Village of Blood",
+          "River of Blood"
+        ]
+      }
+    ]
+  },
+  "418370": {
+    "name": "Resident Evil 7 Biohazard",
+    "sections": [
+      {
+        "dlc": "Banned Footage Vol. 1",
+        "titles": [
+          "Dead by Dawn?",
+          "Sleepless in Dulvey",
+          "Like Mama Used to Make",
+          "Ratcatcher",
+          "Ethan Never Dies"
+        ]
+      },
+      {
+        "dlc": "Banned Footage Vol. 2",
+        "titles": [
+          "Eye in the Sky",
+          "Card Shark",
+          "You Gotta Know When To Hold 'Em",
+          "Butterfly Effect",
+          "One Instinct: Survival",
+          "Don't Keep the Man Waiting",
+          "Miracle Chef",
+          "Best Birthday Ever"
+        ]
+      },
+      {
+        "dlc": "Not A Hero",
+        "titles": [
+          "Mission Accomplished",
+          "You're the Hero Now"
+        ]
+      },
+      {
+        "dlc": "End of Zoe",
+        "titles": [
+          "Promise Kept",
+          "King of the Swamp",
+          "The Only Guns You Need",
+          "Fastest Man in the Swamp",
+          "Queensberry Rules",
+          "Swamp Warfare"
+        ]
+      }
+    ]
+  },
+  "782330": {
+    "name": "DOOM Eternal",
+    "sections": [
+      {
+        "dlc": "The Ancient Gods - Part One",
+        "titles": [
+          "Torrential Pain",
+          "To Take a Life Sphere",
+          "Regime Change",
+          "1-Upsmanship",
+          "Lucky Charm Bracelet",
+          "Hypersonic",
+          "Required Reading"
+        ]
+      },
+      {
+        "dlc": "The Ancient Gods - Part Two",
+        "titles": [
+          "Crystal Spelunker",
+          "Cross the Threshold",
+          "Siege the Day",
+          "Tougher Than Nails",
+          "Rest Your Weary Fists",
+          "Live Die Reload",
+          "Critical Literature"
+        ]
+      },
+      {
+        "dlc": "Horde Mode",
+        "titles": [
+          "Let's Play",
+          "Reinvent the Weapon Wheel",
+          "Game Over"
+        ]
+      }
+    ]
+  },
+  "239140": {
+    "name": "Dying Light",
+    "sections": [
+      {
+        "dlc": "The Following",
+        "titles": [
+          "Afraid to get wet?",
+          "And you liked him, didn't you?",
+          "I was waiting for you for so long",
+          "Sweaty palms?",
+          "It wasn't that hard, was it?",
+          "What if you picked the other one?",
+          "I felt your presence",
+          "You realize it's only points, don't you?",
+          "Formidophobic? Interesting…",
+          "I don't approve of mindless fun"
+        ]
+      },
+      {
+        "dlc": "The Bozak Horde",
+        "titles": [
+          "Get the Bozak",
+          "Together Till the End",
+          "Electric Whisper",
+          "Things That Go Ka-Boom",
+          "Robin Hood Theory"
+        ]
+      },
+      {
+        "dlc": "Hellraid",
+        "titles": [
+          "Beginnings are hard",
+          "Throw me a bone",
+          "Non omnis moriar",
+          "Blocked by Ba'al",
+          "Clavis was a key all along",
+          "Time to file a tax form",
+          "Wake up!",
+          "Well-read",
+          "Fast as hell",
+          "Into the lava"
+        ]
+      },
+      {
+        "dlc": "Parkour Fever",
+        "titles": [
+          "The Boy Who Could Run",
+          "GD Parkour Instructor",
+          "Pearls in the Mud"
+        ]
+      }
+    ]
+  },
+  "534380": {
+    "name": "Dying Light 2 Stay Human",
+    "sections": [
+      {
+        "dlc": "Bloody Ties",
+        "titles": [
+          "Nemesis",
+          "Enter the Hall",
+          "Night of Terrors",
+          "My Friend, Ciro",
+          "Skullcrusher",
+          "The Madman of Villedor",
+          "True Champion",
+          "Connoisseur"
+        ]
+      }
+    ]
+  },
+  "412020": {
+    "name": "Metro Exodus",
+    "sections": [
+      {
+        "dlc": "The Two Colonels",
+        "titles": [
+          "New Year",
+          "Duty and conscience",
+          "Father and son",
+          "Real Colonel",
+          "The whole picture",
+          "Mind you, it's quite heavy!",
+          "Dodge master",
+          "It's just a scratch"
+        ]
+      },
+      {
+        "dlc": "Sam's Story",
+        "titles": [
+          "Cinephile",
+          "Trapper",
+          "Untouchable",
+          "The Last Hero",
+          "A Man of Principle",
+          "Great Owl",
+          "Music Lover",
+          "Lord of War"
+        ]
+      },
+      {
+        "dlc": "Ranger Update",
+        "titles": [
+          "Toy seller",
+          "Mutation",
+          "Iron Mode"
+        ]
+      }
+    ]
+  },
+  "1449560": {
+    "name": "Metro Exodus Enhanced Edition",
+    "sections": [
+      {
+        "dlc": "The Two Colonels",
+        "titles": [
+          "New Year",
+          "Duty and conscience",
+          "Father and son",
+          "Real Colonel",
+          "The whole picture",
+          "Mind you, it's quite heavy!",
+          "Dodge master",
+          "It's just a scratch"
+        ]
+      },
+      {
+        "dlc": "Sam's Story",
+        "titles": [
+          "Cinephile",
+          "Trapper",
+          "Untouchable",
+          "The Last Hero",
+          "A Man of Principle",
+          "Great Owl",
+          "Music Lover",
+          "Lord of War"
+        ]
+      },
+      {
+        "dlc": "Ranger Update",
+        "titles": [
+          "Toy seller",
+          "Mutation",
+          "Iron Mode"
+        ]
+      }
+    ]
+  },
+  "397540": {
+    "name": "Borderlands 3",
+    "sections": [
+      {
+        "dlc": "Moxxi's Heist of the Handsome Jackpot",
+        "titles": [
+          "A Proper Hand-Off",
+          "Firebug",
+          "Killer Look",
+          "Scovillain",
+          "Shoe Money Tonight",
+          "Don't Be A Stranger",
+          "Who Collects The Collector?"
+        ]
+      },
+      {
+        "dlc": "Guns, Love, and Tentacles",
+        "titles": [
+          "Good One, Babe",
+          "Industrious In The Face Of Cosmic Terror",
+          "Party's Still On!",
+          "Whispers On The Wind",
+          "A Hunter, Through And Through",
+          "Love Is The Fifth Dimension",
+          "I'm Floudering Up Here",
+          "Older Than The Trees"
+        ]
+      },
+      {
+        "dlc": "Bounty of Blood",
+        "titles": [
+          "How The West Was Done",
+          "That's Quite Challenging",
+          "Helpful Hunter",
+          "Stone Cold Killer",
+          "It's A Wash",
+          "Getting Off Track",
+          "Ruin On The Horizon",
+          "Bounty: Hunted"
+        ]
+      },
+      {
+        "dlc": "Psycho Krieg and the Fantastic Fustercluck",
+        "titles": [
+          "Meat and Greet",
+          "The Blast and the Furious",
+          "Brain Pain Train Slain",
+          "Trauma Center",
+          "Red Wrath and Beyond",
+          "Ye Who Enter",
+          "Fustercluck Off"
+        ]
+      },
+      {
+        "dlc": "Designer's Cut",
+        "titles": [
+          "In the Eye of a Murdercane",
+          "Treat Yo Self",
+          "Complex Made Simple"
+        ]
+      },
+      {
+        "dlc": "Director's Cut",
+        "titles": [
+          "Demysteriouslierified",
+          "Blood Sucking Freak",
+          "Might Beyond Sight"
+        ]
+      }
+    ]
+  },
+  "271590": {
+    "name": "Grand Theft Auto V Legacy",
+    "sections": [
+      {
+        "dlc": "The Doomsday Heist",
+        "titles": [
+          "Getting Started",
+          "The Data Breaches",
+          "The Bogdan Problem",
+          "The Doomsday Scenario",
+          "A World Worth Saving",
+          "Orbital Obliteration",
+          "Elitist",
+          "Masterminds"
+        ]
+      }
+    ]
+  },
+  "582010": {
+    "name": "MONSTER HUNTER: WORLD",
+    "sections": [
+      {
+        "dlc": "Iceborne",
+        "titles": [
+          "Conqueror of the Hinterlands",
+          "The Beginning of a New Expedition",
+          "Time to Get Serious",
+          "The Elusive Elder Dragon",
+          "Indomitable Spirit",
+          "The Old Everwyrm",
+          "An End and a Beginning",
+          "To the Land of Discoveries",
+          "Evolving Ecology",
+          "In Search of Rare Materials",
+          "Insatiable Investigator",
+          "Fate's Conclusion",
+          "Master Explorer",
+          "Source of Relaxation",
+          "Clutch Claw Neophyte",
+          "Golden Gleam",
+          "Friendly Pointer",
+          "Sweet Melody",
+          "Submerged Mystery",
+          "Celestial Illusion",
+          "Deft Digger",
+          "Creatures of the Earth",
+          "Unwavering Defense",
+          "Devastating Offense",
+          "Personal Treasure",
+          "First Ride",
+          "Experienced Rider",
+          "Fledgling Collector",
+          "Veteran Collector",
+          "Ultimate Collector",
+          "Remodeler",
+          "Interior Decorator",
+          "Architectural Artist",
+          "Eager Engineer",
+          "Skilled Steamworker",
+          "Another Miniature Crown",
+          "Another Giant Crown",
+          "Fledgling Observer",
+          "Outstanding Observer",
+          "Helpful Hunter",
+          "Master of Masters",
+          "Monster Master",
+          "True Miniature Crown Collector",
+          "True Large Crown Collector",
+          "The True Hunt Begins",
+          "Hunter Prodigy",
+          "Master Capturer",
+          "Master Slayer",
+          "Confronting the Unknown",
+          "Seen It All"
+        ]
+      }
+    ]
+  },
+  "1446780": {
+    "name": "MONSTER HUNTER RISE",
+    "sections": [
+      {
+        "dlc": "Sunbreak",
+        "titles": [
+          "Royal Request for Cooperation",
+          "Long-Distance Binoculars",
+          "Survey Cape",
+          "Azure Feather Fountain Pen",
+          "Majestic Desk Banner",
+          "Royal Declaration of Gratitude",
+          "Record of Utmost Valor - Master",
+          "Snowy Cohoot Mini-Pouch",
+          "Record of Utmost Valor - Arena",
+          "Painting - Foreign Threads",
+          "Painting - Seicho's Place",
+          "Cups of Friendship",
+          "Painting - Crimson Nightmare",
+          "Sea-Blue Amulet",
+          "Copal Brooch",
+          "Beloved Bouquet",
+          "Familiar Construction Kit",
+          "Great Wirebug Medal",
+          "Immaculate Bookmark",
+          "Natural Picture Frame",
+          "Transcender's Red Sash",
+          "Great Helmet",
+          "Gorgeous Helm",
+          "Solid Padlock",
+          "Maestro's Trusty Tools",
+          "Secret Honey Jar",
+          "Napping Felyne & Canyne",
+          "Sojourn Necklace",
+          "Buddy Whistle",
+          "Flaky Canyne Pie",
+          "Polychrome Acorn",
+          "Windbreaker Scarf",
+          "Jewelgrass Planter",
+          "Unbreakable Bag",
+          "Comfortable Sandals",
+          "Hunter's Bronze Shield",
+          "Hunter's Silver Shield",
+          "Hunter's Gold Shield",
+          "Miniature Crown Shield",
+          "Gold Crown Shield",
+          "Anomaly Hunt Silver Trophy",
+          "Anomaly Hunt Gold Trophy",
+          "Anomaly Research Report",
+          "Vermilion Amber Essence",
+          "Bahari's Hand-Wound Birdie",
+          "Smithy's Custom-made Gloves",
+          "Smithy's Tools of the Trade",
+          "Surmounter's Slaying Shield",
+          "Shining Surmounter's Shield",
+          "Hero's Accolade"
+        ]
+      }
+    ]
+  },
+  "205100": {
+    "name": "Dishonored",
+    "sections": [
+      {
+        "dlc": "Dunwall City Trials",
+        "titles": [
+          "Mrs Pilsen's Remorse",
+          "Void Star",
+          "By My Hand Alone",
+          "Assassin Vs. Machine",
+          "Rare Collector",
+          "Long Way Down",
+          "Headhunter",
+          "Daredevil",
+          "Natural Talent",
+          "Time Management"
+        ]
+      },
+      {
+        "dlc": "The Knife of Dunwall",
+        "titles": [
+          "Just Business",
+          "Missing Pieces",
+          "Well Connected",
+          "No Regrets",
+          "Redemptive Path",
+          "Whisper Ways",
+          "Cleaner Hands",
+          "Rats and Ashes",
+          "Message from the Empress",
+          "Stone Cold Heart"
+        ]
+      },
+      {
+        "dlc": "The Brigmore Witches",
+        "titles": [
+          "Parting Shot",
+          "Breakout",
+          "Gangs of Dunwall",
+          "Deal Maker",
+          "All Come To Ruin",
+          "Changed Ways",
+          "Silence is Golden",
+          "Cleanest Hands",
+          "Enough Coin to Disappear",
+          "Wall of Flesh"
+        ]
+      }
+    ]
+  },
+  "2215430": {
+    "name": "Ghost of Tsushima DIRECTOR'S CUT",
+    "sections": [
+      {
+        "dlc": "New Game+",
+        "titles": [
+          "Grand Opening",
+          "A Legend for All Time"
+        ]
+      },
+      {
+        "dlc": "Legends Mode",
+        "titles": [
+          "Promising Start",
+          "True Understanding",
+          "Self-Actualized",
+          "Ultimate Truth",
+          "Ultimate Warrior",
+          "Transcendence"
+        ]
+      },
+      {
+        "dlc": "Legends: Rivals & Mastery",
+        "titles": [
+          "Champion of the Kami",
+          "Honor Bound",
+          "Cursed No More",
+          "A Painful Blockage"
+        ]
+      },
+      {
+        "dlc": "Iki Island: Story",
+        "titles": [
+          "Out of the Past",
+          "The Benefit of All Beings",
+          "Treasures of the Past",
+          "The Butcher Redeemed",
+          "Elegy for Kazumasa",
+          "Friend to All Raiders",
+          "Common Courtesy"
+        ]
+      },
+      {
+        "dlc": "Iki Island: Exploration",
+        "titles": [
+          "A Few Splinters",
+          "Chiyoko's Song",
+          "Well-Rounded Warrior",
+          "Blood on Your Hands",
+          "Pride of Ishikawa",
+          "Monkey See"
+        ]
+      }
+    ]
+  },
+  "356190": {
+    "name": "Middle-earth: Shadow of War",
+    "sections": [
+      {
+        "dlc": "The Blade of Galadriel",
+        "titles": [
+          "Unlikely Alliances",
+          "Holding the Line",
+          "Flash Mob",
+          "Scorched Earth",
+          "Problem Solved",
+          "Banished Ambition",
+          "The Time has Come",
+          "Complete in Defeat",
+          "Elven Conquest",
+          "I See the Light"
+        ]
+      },
+      {
+        "dlc": "The Desolation of Mordor",
+        "titles": [
+          "Eastern Front",
+          "No Way Out",
+          "Belly of the Beast",
+          "Festival of Blood",
+          "Point of No Return",
+          "Reap What You Sow",
+          "Gauntlet",
+          "Shadows of the Sand",
+          "Baranor the Conqueror",
+          "Bombardier"
+        ]
+      }
+    ]
+  },
+  "750920": {
+    "name": "Shadow of the Tomb Raider",
+    "sections": [
+      {
+        "dlc": "The Forge",
+        "titles": [
+          "Echoes of the Fast",
+          "Bleeding Edge",
+          "Destiny's Trialed",
+          "Echoes of the Furious",
+          "Heir Born"
+        ]
+      },
+      {
+        "dlc": "The Pillar",
+        "titles": [
+          "Go With The Flow",
+          "That Was A Breeze",
+          "Float Like A Butterfly",
+          "Sting Like A Bee",
+          "Eyes Of The Storm"
+        ]
+      },
+      {
+        "dlc": "The Nightmare",
+        "titles": [
+          "Harmony",
+          "Monkey Do",
+          "Howl Long",
+          "Organ Grinder",
+          "Creature Comforts"
+        ]
+      },
+      {
+        "dlc": "The Price of Survival",
+        "titles": [
+          "He Ain't Heavy",
+          "Mushroom With A View",
+          "Go Cart",
+          "Cannonized",
+          "Dressed For Success"
+        ]
+      },
+      {
+        "dlc": "The Serpent's Heart",
+        "titles": [
+          "Whole World Blind",
+          "Hydro Power",
+          "Rapids",
+          "Go Fish",
+          "Spoiled For Choice"
+        ]
+      },
+      {
+        "dlc": "The Grand Caiman",
+        "titles": [
+          "Leaping Lizards",
+          "Caiman Conquered",
+          "Zip It",
+          "Offshore Count",
+          "Ready To Rumble"
+        ]
+      },
+      {
+        "dlc": "The Path Home",
+        "titles": [
+          "Chel Game",
+          "Chak Attack",
+          "Put Herself Together",
+          "Moonlight Sonata",
+          "Moonlit Knight",
+          "Seasoned Pro"
+        ]
+      }
+    ]
+  },
+  "268910": {
+    "name": "Cuphead",
+    "sections": [
+      {
+        "dlc": "The Delicious Last Course",
+        "titles": [
+          "A Vacation in the Wilds",
+          "Ranger",
+          "Alive and Kicking",
+          "Decadent",
+          "The Golden Touch",
+          "The Latest Sensation",
+          "Checkmate",
+          "A King's Admiration",
+          "Compliments to the Chef",
+          "Cooked to Perfection",
+          "The High Hat",
+          "Hearty",
+          "A Horrible Night To Have a Curse",
+          "Paladin"
+        ]
+      }
+    ]
+  },
+  "632360": {
+    "name": "Risk of Rain 2",
+    "sections": [
+      {
+        "dlc": "Survivors of the Void",
+        "titles": [
+          "Dragged Below",
+          "Railgunner: Annihiliator",
+          "Railgunner: Marksman",
+          "Railgunner: Trickshot",
+          "Railgunner: Mastery",
+          "「V??oid Fiend』: Mastery"
+        ]
+      },
+      {
+        "dlc": "Seekers of the Storm",
+        "titles": [
+          "King of the Hill",
+          "Purified Freedom",
+          "Order Up!",
+          "CHEF: Mastery",
+          "CHEF: Barbecued Bison Recipe Complete",
+          "CHEF: You've Always Been Crazy",
+          "CHEF: It's Getting Hot In Here!",
+          "False Son: Mastery",
+          "False Son: Stare Them Down",
+          "False Son: Family Bonding",
+          "False Son: Protein Heavy Diet",
+          "Seeker: Mastery",
+          "Seeker: Clear Mind",
+          "Seeker: Scorched Earth",
+          "Seeker: Airborne Souls",
+          "Acrid: Cleared Prime Meridian",
+          "Artificer: Cleared Prime Meridian",
+          "Captain: Cleared Prime Meridian",
+          "Commando: Cleared Prime Meridian",
+          "Engineer: Cleared Prime Meridian",
+          "Huntress: Cleared Prime Meridian",
+          "Loader: Cleared Prime Meridian",
+          "MUL-T: Cleared Prime Meridian",
+          "Mercenary: Cleared Prime Meridian",
+          "Railgunner: Cleared Prime Meridian",
+          "REX: Cleared Prime Meridian",
+          "Void Fiend: Cleared Prime Meridian",
+          "Experienced Rebirth",
+          "Trial of Devotion",
+          "Trial of Delusion"
+        ]
+      },
+      {
+        "dlc": "Alloyed Collective",
+        "titles": [
+          "Engineer: Purge",
+          "Bandit: Accept and Decompile",
+          "Captain: Accept and Decompile",
+          "Loader: Accept and Decompile",
+          "Artificer: Accept and Decompile",
+          "REX: Accept and Decompile",
+          "Commando: Purge",
+          "Acrid: Purge",
+          "Huntress: Purge",
+          "Mercenary: Purge",
+          "MUL-T: Purge",
+          "Drifter: Mastery",
+          "Drifter: Trash Compactor",
+          "Drifter: Leave No Trace",
+          "Drifter: In The Bag",
+          "Operator: Putting Together a Team",
+          "Operator: Not So Different",
+          "Operator: That Just Happened",
+          "Operator: That All You Got?",
+          "Operator: Mastery",
+          "Lost in Transit",
+          "Trial of Prestige"
+        ]
+      },
+      {
+        "dlc": "Hallowed Concepts",
+        "titles": [
+          "A Broken Ritual",
+          "Acolyte: Mastery",
+          "Acolyte: Memento Mori",
+          "Acolyte: Bloodbath",
+          "Acolyte: Not Even Close",
+          "Acolyte: Hit List",
+          "Enforcer: Mastery",
+          "Enforcer: Dying to Meet You",
+          "Enforcer: Burning Lead",
+          "Enforcer: +PARRY",
+          "Enforcer: Indomitable",
+          "Enforcer: Safe and Sound",
+          "Commando: Dying to Meet You",
+          "Huntress: Dying to Meet You",
+          "Bandit: Memento Mori",
+          "MUL-T: Against All Odds",
+          "Engineer: Memento Mori",
+          "Artificer: Memento Mori",
+          "Mercenary: Against All Odds",
+          "REX: Memento Mori",
+          "Loader: Against All Odds",
+          "Acrid: Dying to Meet You",
+          "Captain: Memento Mori",
+          "Railgunner: Against All Odds",
+          "?V??oid Fiend?: Against All Odds",
+          "Seeker: Dying to Meet You",
+          "False Son: Against All Odds",
+          "CHEF: Dying to Meet You",
+          "Artificer: One Giant Leap",
+          "Commando: Retribution",
+          "Engineer: Mad Scientist",
+          "Huntress: Tomb Raider",
+          "REX: Invasive Growth",
+          "Acrid: Miracle"
+        ]
+      },
+      {
+        "dlc": "Anniversary Update",
+        "titles": [
+          "Bandit: Mastery",
+          "Bandit: Classic Man",
+          "Bandit: B&E",
+          "Bandit: Sadist",
+          "Captain: Smushed",
+          "Loader: The Thunderdome",
+          "Mercenary: Flash of Blades",
+          "MUL-T: Seventh Day",
+          "REX: Full of Life"
+        ]
+      }
+    ]
+  },
+  "588650": {
+    "name": "Dead Cells",
+    "sections": [
+      {
+        "dlc": "Rise of the Giant",
+        "titles": [
+          "Perfect extraction",
+          "Size doesn't matter",
+          "I don't step on toes...",
+          "You dig",
+          "Hot and cold",
+          "Life on the edge",
+          "Stargazing",
+          "David and Goliath...",
+          "Nothing left to... collect."
+        ]
+      },
+      {
+        "dlc": "The Bad Seed",
+        "titles": [
+          "I've got my eyes on you...",
+          "Take that, sucker!",
+          "Who's a good boi?",
+          "Pact with the devil",
+          "Go play outside!",
+          "The mud is getting warm, so you might as well swim.",
+          "Knee deep in mud..."
+        ]
+      },
+      {
+        "dlc": "Fatal Falls",
+        "titles": [
+          "Blades N' Roses",
+          "Beware the step!",
+          "Sky Fall",
+          "In mushroom, we trust.",
+          "Watering Time!",
+          "Green thumbs",
+          "First aid",
+          "Me, jealous?",
+          "Pool Party",
+          "A cut above",
+          "Trapped Trapper",
+          "The cowl does not make the monk"
+        ]
+      },
+      {
+        "dlc": "The Queen and the Sea",
+        "titles": [
+          "Iceberg right ahead!",
+          "8th wonder",
+          "A sparkle in the night",
+          "Her Majesty",
+          "Lilibet",
+          "Long live the Queen",
+          "Full house",
+          "On Her Majesty's Secret Service",
+          "Oh how fast they grow!",
+          "Black flag",
+          "Spare!",
+          "Plank walk",
+          "Put that thing back where it came from or so help me",
+          "Infiltration",
+          "Herder",
+          "You're not my family",
+          "Firefighter",
+          "Unwavering loyalty"
+        ]
+      },
+      {
+        "dlc": "Return to Castlevania",
+        "titles": [
+          "Am I still on the island?",
+          "Into the vampire's den",
+          "Don't fear the Reaper",
+          "What is a man?",
+          "Death comes for us all... but not you!",
+          "Dodge Death!",
+          "You don't belong in this world!",
+          "See you in 100 years",
+          "Honorary Belmont",
+          "I still have 8 lives",
+          "Can you stop moving please?!",
+          "Does what it says on the tin",
+          "Knowledge is power"
+        ]
+      },
+      {
+        "dlc": "Barrels o' Fun & Break the Bank",
+        "titles": [
+          "Cheers!",
+          "Born sapper",
+          "Return to sender",
+          "The Bank always wins in the end",
+          "Up to the eyeball in debt",
+          "Bag of Tricks"
+        ]
+      }
+    ]
+  },
+  "753640": {
+    "name": "Outer Wilds",
+    "sections": [
+      {
+        "dlc": "Echoes of the Eye",
+        "titles": [
+          "Around the world in 90 seconds",
+          "The Silenced Cartographer",
+          "Tubular!",
+          "Early Adopter",
+          "The Grate Filter",
+          "Flat Hearther",
+          "Celsius 232.78",
+          "Ghosts in the Machine",
+          "Sleep. Wake. Repeat.",
+          "Simulation Hypothesis",
+          "Fire Arrows",
+          "1 / 900",
+          "You'll Never Take Me Alive!",
+          "Oof Ouch, My Bones"
+        ]
+      }
+    ]
+  },
+  "2114740": {
+    "name": "Blasphemous 2",
+    "sections": [
+      {
+        "dlc": "Mea Culpa",
+        "titles": [
+          "In Repose",
+          "Prisoner of the Holy Return",
+          "At the Mercy of the Grievous Miracle",
+          "Post-Mortem",
+          "Dedicated Explorer",
+          "Consummate Collector",
+          "Mind Your Head",
+          "Cruel Compassion",
+          "Legacy of the Twisted One"
+        ]
+      },
+      {
+        "dlc": "The Third Sin",
+        "titles": [
+          "Atonement of Sins",
+          "Embrujo of the Flames",
+          "Chorus of the Servants",
+          "Omnis Facies Poenitentiae",
+          "Unbreakable Bond"
+        ]
+      }
+    ]
+  },
+  "424840": {
+    "name": "Little Nightmares",
+    "sections": [
+      {
+        "dlc": "Secrets of the Maw: The Depths",
+        "titles": [
+          "So Close",
+          "Not Alone",
+          "Fun & Games Ahead"
+        ]
+      },
+      {
+        "dlc": "Secrets of the Maw: The Hideaway",
+        "titles": [
+          "End in Sight",
+          "Is Anybody Out There?",
+          "Ashes in The Maw"
+        ]
+      },
+      {
+        "dlc": "Secrets of the Maw: The Residence",
+        "titles": [
+          "We'll Meet Again",
+          "Ashes to Ashes",
+          "I'm Losing You"
+        ]
+      }
+    ]
+  },
+  "323190": {
+    "name": "Frostpunk",
+    "sections": [
+      {
+        "dlc": "The Last Autumn",
+        "titles": [
+          "Builder",
+          "The Last Autumn Survivor",
+          "Iron Man (The Last Autumn)",
+          "Perfectionist",
+          "I'll Be Home for Christmas",
+          "On the Waterfront",
+          "Fisher King",
+          "Not great, not terrible",
+          "Messrs Gabriel",
+          "Emissions Reduction",
+          "All Along the Watchtower",
+          "Arise Ye Workers",
+          "Bonus Pater Familias",
+          "No Crunch",
+          "Ducks in a Row",
+          "Weathering the Storm",
+          "Winter Ready",
+          "One More Day Syndrome",
+          "A for Effort",
+          "It Was Me All Along"
+        ]
+      },
+      {
+        "dlc": "On The Edge",
+        "titles": [
+          "This is New London, Over",
+          "Bald Mountain",
+          "You Had To Do It",
+          "Green Thumb",
+          "Defender of the Oppressed",
+          "Guardian",
+          "First Steps",
+          "Contractor",
+          "Frostland Explorer",
+          "I Feel Lucky",
+          "All Your Base Are Connect To Us",
+          "Social Activist",
+          "Slave Driver",
+          "Unforgiven",
+          "We Are In This Together",
+          "Iron Man (On The Edge)",
+          "On The Edge Survivor",
+          "Endless Social Activist",
+          "I See Friends Holding Hands",
+          "Endless Slave Driver"
+        ]
+      },
+      {
+        "dlc": "The Fall of Winterhome",
+        "titles": [
+          "Winterhome",
+          "All children on board",
+          "Full Dreadnought",
+          "The Winterhome Survivor",
+          "Iron Man (Fall of Winterhome)"
+        ]
+      },
+      {
+        "dlc": "Endless & Survivor Updates",
+        "titles": [
+          "New Home Survivor",
+          "Refugees Survivor",
+          "The Arks Survivor",
+          "Master Archivist",
+          "A Tomb for Memories",
+          "Hi Marek!",
+          "Full House",
+          "Notting Hollow",
+          "Let There Be Light",
+          "Hyde Park Corner",
+          "Walk on the Grass",
+          "Backup Plan",
+          "Marathon Medium",
+          "Ultramarathon Medium",
+          "Marathon Hard",
+          "Ultramarathon Hard",
+          "Marathon Extreme",
+          "Ultramarathon Extreme",
+          "There was no Waldo",
+          "Rise of the Machines",
+          "By the Sweat of their Brow"
+        ]
+      }
+    ]
+  },
+  "1313140": {
+    "name": "Cult of the Lamb",
+    "sections": [
+      {
+        "dlc": "Relics of the Old Faith",
+        "titles": [
+          "Relics of the Old Faith",
+          "Shake Down",
+          "True Love Found",
+          "Slayer of Souls",
+          "Leader of Leaders"
+        ]
+      },
+      {
+        "dlc": "Sins of the Flesh",
+        "titles": [
+          "Holder of History",
+          "Setter of Trends",
+          "Apostles",
+          "Aesthetics of the Lamb",
+          "Regenerate",
+          "Propagate the Flock"
+        ]
+      },
+      {
+        "dlc": "Woolhaven",
+        "titles": [
+          "Maker of Legends",
+          "The Prodigal Child",
+          "Eat the Rich",
+          "The Complete Collection",
+          "Woolhaven Reborn",
+          "Swing of the Axe",
+          "Killer Instinct",
+          "Rot No More",
+          "Respect Thy Mother"
+        ]
+      }
+    ]
+  },
+  "292030": {
+    "name": "The Witcher 3: Wild Hunt",
+    "sections": [
+      {
+        "dlc": "Hearts of Stone",
+        "titles": [
+          "Can Quit Anytime I Want",
+          "Curator of Nightmares",
+          "I Wore Ofieri Before It Was Cool",
+          "I'm Not Kissing That",
+          "Killed It",
+          "Let the Good Times Roll!",
+          "Moo-rderer",
+          "Pacta Sunt Servanda",
+          "Rad Steez, Bro!",
+          "Return to Sender",
+          "Shopaholic",
+          "When It's Many Against One...",
+          "Wild Rose Dethorned"
+        ]
+      },
+      {
+        "dlc": "Blood and Wine",
+        "titles": [
+          "A Knight to Remember",
+          "David and Golyat",
+          "Dressed to Kill",
+          "Embodiment of the Five Virtues",
+          "Hasta la Vista™",
+          "I Have a Gwent Problem",
+          "Kling of the Clink",
+          "Last Action Hero",
+          "Playing House",
+          "The Grapes of Wrath Stomped",
+          "The Witcher's Gone South",
+          "Turned Every Stone",
+          "Weapon \"W\""
+        ]
+      }
+    ]
+  },
+  "377160": {
+    "name": "Fallout 4",
+    "sections": [
+      {
+        "dlc": "Automatron",
+        "titles": [
+          "Mechanical Menace",
+          "Headhunting",
+          "Restoring Order",
+          "Robot Hunter",
+          "The Most Toys"
+        ]
+      },
+      {
+        "dlc": "Wasteland Workshop",
+        "titles": [
+          "Docile",
+          "Instigator",
+          "Trapper"
+        ]
+      },
+      {
+        "dlc": "Far Harbor",
+        "titles": [
+          "New England Vacationer",
+          "Hooked",
+          "Push Back the Fog",
+          "Just Add Saltwater",
+          "The Islander's Almanac",
+          "Cleansing the Land",
+          "Far From Home",
+          "Where You Belong",
+          "The Way Life Should Be",
+          "Close to Home"
+        ]
+      },
+      {
+        "dlc": "Contraptions Workshop",
+        "titles": [
+          "Time Out",
+          "Show Off",
+          "Mass Production"
+        ]
+      },
+      {
+        "dlc": "Vault-Tec Workshop",
+        "titles": [
+          "Better Living Underground",
+          "Oversight",
+          "Vault Dweller"
+        ]
+      },
+      {
+        "dlc": "Nuka-World",
+        "titles": [
+          "Taken for a Ride",
+          "Beverageer",
+          "Raiding for a Living",
+          "Diebrarian",
+          "Hostile Takeover",
+          "The Grand Tour",
+          "Home Sweet Home",
+          "Eyes on the Prize",
+          "All Sugared Up",
+          "Power Play"
+        ]
+      }
+    ]
+  },
+  "22380": {
+    "name": "Fallout: New Vegas",
+    "sections": [
+      {
+        "dlc": "Dead Money",
+        "titles": [
+          "Assemble Your Crew",
+          "Cash Out",
+          "Having a Ball",
+          "Safety Deposit Box",
+          "Sierra Souvenir Aficionado"
+        ]
+      },
+      {
+        "dlc": "Honest Hearts",
+        "titles": [
+          "In A Foreign Land",
+          "May My Hand Forget Its Skill",
+          "O Daughter of Babylon",
+          "Restore Our Fortunes",
+          "When We Remembered Zion"
+        ]
+      },
+      {
+        "dlc": "Old World Blues",
+        "titles": [
+          "Cardiac Arrest!",
+          "Make Up Your Mind",
+          "Making Friends",
+          "Outsmarted",
+          "Spinal-Tapped"
+        ]
+      },
+      {
+        "dlc": "Lonesome Road",
+        "titles": [
+          "Condemned to Repeat It",
+          "ED-Ecated",
+          "Hometown Hero",
+          "Rocket's Red Glare",
+          "Warhead Hunter"
+        ]
+      },
+      {
+        "dlc": "Gun Runners' Arsenal",
+        "titles": [
+          "Combat Veteran",
+          "Curios and Relics",
+          "Master of the Arsenal",
+          "Pros Only",
+          "Up to the Challenge"
+        ]
+      }
+    ]
+  },
+  "72850": {
+    "name": "The Elder Scrolls V: Skyrim",
+    "sections": [
+      {
+        "dlc": "Dawnguard",
+        "titles": [
+          "A New You",
+          "Auriel's Bow",
+          "Awakening",
+          "Beyond Death",
+          "Kindred Judgment",
+          "Legend",
+          "Lost to the Ages",
+          "Soul Tear",
+          "Vampire Mastered",
+          "Werewolf Mastered"
+        ]
+      },
+      {
+        "dlc": "Hearthfire",
+        "titles": [
+          "Architect",
+          "Land Baron",
+          "Landowner",
+          "Master Architect",
+          "Proud Parent"
+        ]
+      },
+      {
+        "dlc": "Dragonborn",
+        "titles": [
+          "At the Summit of Apocrypha",
+          "Dragon Aspect",
+          "Dragonrider",
+          "Hidden Knowledge",
+          "Outlander",
+          "Raven Rock Owner",
+          "Solstheim Explorer",
+          "Stalhrim Crafter",
+          "The Path of Knowledge",
+          "The Temple of Miraak"
+        ]
+      }
+    ]
+  },
+  "489830": {
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "sections": [
+      {
+        "dlc": "Dawnguard",
+        "titles": [
+          "A New You",
+          "Auriel's Bow",
+          "Awakening",
+          "Beyond Death",
+          "Kindred Judgment",
+          "Legend",
+          "Lost to the Ages",
+          "Soul Tear",
+          "Vampire Mastered",
+          "Werewolf Mastered"
+        ]
+      },
+      {
+        "dlc": "Hearthfire",
+        "titles": [
+          "Architect",
+          "Land Baron",
+          "Landowner",
+          "Master Architect",
+          "Proud Parent"
+        ]
+      },
+      {
+        "dlc": "Dragonborn",
+        "titles": [
+          "At the Summit of Apocrypha",
+          "Dragon Aspect",
+          "Dragonrider",
+          "Hidden Knowledge",
+          "Outlander",
+          "Raven Rock Owner",
+          "Solstheim Explorer",
+          "Stalhrim Crafter",
+          "The Path of Knowledge",
+          "The Temple of Miraak"
+        ]
+      }
+    ]
+  },
+  "582160": {
+    "name": "Assassin's Creed Origins",
+    "sections": [
+      {
+        "dlc": "The Hidden Ones",
+        "titles": [
+          "New Recruits",
+          "Prison Break",
+          "Surgical Strikes",
+          "Team Play",
+          "The Greater Good",
+          "Walls of the Ruler",
+          "What Time Is It?",
+          "Zip It Off"
+        ]
+      },
+      {
+        "dlc": "Discovery Tour",
+        "titles": [
+          "Archeologist",
+          "First Visit",
+          "Polymorph"
+        ]
+      },
+      {
+        "dlc": "The Curse of the Pharaohs",
+        "titles": [
+          "Dark Horse",
+          "Higher Power",
+          "Lift The Curse",
+          "Project Comet",
+          "Pyromaniac",
+          "Sting in the Tale"
+        ]
+      }
+    ]
+  },
+  "812140": {
+    "name": "Assassin's Creed Odyssey",
+    "sections": [
+      {
+        "dlc": "Additional Feats",
+        "titles": [
+          "A Brother's Seduction",
+          "A Friend Worth Dying For",
+          "A Poet's Legacy",
+          "Divine Intervention",
+          "Every Story Has An Ending",
+          "Lightning Rod",
+          "Old Flames Burn Brighter",
+          "One Really, Really Bad Day",
+          "The Daughters of Lalaia",
+          "The Heir of Memories",
+          "The Image of Faith",
+          "The Show Must Go On",
+          "Volcanic Sunscreen"
+        ]
+      },
+      {
+        "dlc": "Legacy of the First Blade",
+        "titles": [
+          "Breaking the Limit",
+          "Lone Lion",
+          "Predator and Prey",
+          "The Start of a Legacy",
+          "Without a Trace",
+          "Blood of Leonidas",
+          "Fire on Water",
+          "Parry to Carry",
+          "Rain of Arrows",
+          "Stormculler",
+          "Bittersweet Beginnings",
+          "For Love of Persia",
+          "Kingmaker",
+          "Seeing Red",
+          "Surgical Sniper"
+        ]
+      },
+      {
+        "dlc": "The Fate of Atlantis",
+        "titles": [
+          "Blasphemer",
+          "Gathering Strength",
+          "In the Face of the Gods",
+          "No More Rulers",
+          "The Conqueror",
+          "A True Ruler",
+          "Bad Dog",
+          "Gathering More Strength",
+          "Guardian of the Underworld",
+          "The One",
+          "1 Versus 100",
+          "Gathering Full Strength",
+          "Hephaistos's Apprentice",
+          "Isu Bloodline",
+          "Your Own Medicine"
+        ]
+      }
+    ]
+  },
+  "870780": {
+    "name": "CONTROL Ultimate Edition",
+    "sections": [
+      {
+        "dlc": "The Foundation",
+        "titles": [
+          "< Make/Unmake >",
+          "A Strong Foundation",
+          "Astral Plumbing",
+          "Hostile Work Environment",
+          "Niche Position",
+          "One of Us",
+          "Rush Job",
+          "Star Performance",
+          "Subterranean Research",
+          "Supportive Staff"
+        ]
+      },
+      {
+        "dlc": "AWE",
+        "titles": [
+          "Chief Investigator",
+          "Elevated Mind",
+          "Familiar Methodologies",
+          "In-depth Investigations",
+          "Multiple Applications",
+          "Surge of Power",
+          "Surge Protector",
+          "The Third Thing",
+          "Vending Spree",
+          "Work Smarter, Not Harder",
+          "Workplace Recreation"
+        ]
+      }
+    ]
+  },
+  "1627720": {
+    "name": "Lies of P",
+    "sections": [
+      {
+        "dlc": "Overture",
+        "titles": [
+          "Anguished Guardian",
+          "Beyond Limitless Potential",
+          "Enduring Resolve",
+          "Honor and Revenge",
+          "Memory's Melody",
+          "Puppeteer of Death",
+          "The Blood Artist",
+          "The Rose's Memory",
+          "To Be Human",
+          "Tracker of Dark Secrets",
+          "True Combat Gear Collector"
+        ]
+      }
+    ]
+  },
+  "1222690": {
+    "name": "Dragon Age: Inquisition",
+    "sections": [
+      {
+        "dlc": "Jaws of Hakkon",
+        "titles": [
+          "Firestarter",
+          "Historian",
+          "Legend Marked",
+          "Winter's End"
+        ]
+      },
+      {
+        "dlc": "The Descent",
+        "titles": [
+          "Deep Roads Commander",
+          "Fact Finder",
+          "Giant Slayer",
+          "Shaper of Stone"
+        ]
+      },
+      {
+        "dlc": "Trespasser",
+        "titles": [
+          "Coroner",
+          "Forever Marked",
+          "Lateral Thinker",
+          "Trial of the Emperor",
+          "Trial of the Empress",
+          "Trial of the Fool",
+          "Trial of the Hermit",
+          "Trial of the Lovers",
+          "Trial of the Magician",
+          "Trial of Temperance",
+          "Trial of the Tower"
+        ]
+      }
+    ]
+  },
+  "49520": {
+    "name": "Borderlands 2",
+    "sections": [
+      {
+        "dlc": "Captain Scarlett and her Pirate's Booty",
+        "titles": [
+          "Treasure Hunter",
+          "Gadabout",
+          "Completionist"
+        ]
+      },
+      {
+        "dlc": "Mr. Torgue's Campaign of Carnage",
+        "titles": [
+          "Explosive",
+          "Motorhead",
+          "Obsessed"
+        ]
+      },
+      {
+        "dlc": "Sir Hammerlock's Big Game Hunt",
+        "titles": [
+          "Face Off",
+          "Done That",
+          "Been There"
+        ]
+      },
+      {
+        "dlc": "Tiny Tina's Assault on Dragon Keep",
+        "titles": [
+          "I Totes Planned That Boss",
+          "Yaaaaaay",
+          "Shorty, You So Best",
+          "Girl's Gotta Eat",
+          "It's Like That One Video",
+          "They Was All \"Hey That's Mine\"",
+          "Dang Girl You Ace At This Game",
+          "Hmmmmm",
+          "Keep Rollin' Rollin' Rollin'",
+          "Make it Raaaaaid"
+        ]
+      },
+      {
+        "dlc": "Commander Lilith & The Fight For Sanctuary",
+        "titles": [
+          "Anyway, Here's \"Firewall\"",
+          "Chocolate Chip Confirmed",
+          "Spicy Boy",
+          "Decrypted!",
+          "Painbow Connection",
+          "3 or Bust"
+        ]
+      }
+    ]
+  },
+  "261640": {
+    "name": "Borderlands: The Pre-Sequel",
+    "sections": [
+      {
+        "dlc": "The Holodome Onslaught",
+        "titles": [
+          "Smash the System",
+          "Stronger! Smarter!",
+          "I Welcome Your Attack, Fool"
+        ]
+      },
+      {
+        "dlc": "Claptastic Voyage",
+        "titles": [
+          "Digitize Me!",
+          "Smash and Not Grab",
+          "Totally Recalled",
+          "Shadow Play",
+          "Shadow of Your Former Self",
+          "Wheely Fast",
+          "Sociopathic Networker",
+          "The Gift that Keeps on Giving",
+          "It's Raining Cats and Hotdogs",
+          "No Photographs, Please!"
+        ]
+      }
+    ]
+  },
+  "8870": {
+    "name": "BioShock Infinite",
+    "sections": [
+      {
+        "dlc": "Clash in the Clouds",
+        "titles": [
+          "Friendly Skies",
+          "Duke or Dimwit?",
+          "Rooftop Ruffian",
+          "Hand of the Prophet",
+          "Museum Curator",
+          "Sergeant-at-Arms",
+          "Rope-a-Dope",
+          "The Ol' One-Two",
+          "Missile Defense System",
+          "Blue Ribbon Champ"
+        ]
+      },
+      {
+        "dlc": "Burial at Sea - Episode One",
+        "titles": [
+          "Down in the Briney",
+          "Burial at Sea",
+          "Audio Enthusiast",
+          "Fully Equipped",
+          "Confirmed Luddite",
+          "Cook and Serve",
+          "Chain Reaction",
+          "Break the Ice",
+          "Snowball Effect",
+          "Going Places"
+        ]
+      },
+      {
+        "dlc": "Burial at Sea - Episode Two",
+        "titles": [
+          "Up and Running",
+          "Mein Hair",
+          "Paid in Full",
+          "The Whole Story",
+          "Taffer's Delight",
+          "Making Some Noise",
+          "Twofer",
+          "Glutton for Punishment",
+          "Dead Drop",
+          "Never Saw It Coming"
+        ]
+      }
+    ]
+  },
+  "552520": {
+    "name": "Far Cry 5",
+    "sections": [
+      {
+        "dlc": "Hours of Darkness",
+        "titles": [
+          "Silent Death",
+          "80s Hero",
+          "Wendell's Story",
+          "Roguelike",
+          "Leave no one behind",
+          "Make them count",
+          "Welcome to Nam"
+        ]
+      },
+      {
+        "dlc": "Lost On Mars",
+        "titles": [
+          "DLC: Mars:Bug Squasher",
+          "DLC: Mars: Mars Second Amendment",
+          "DLC: Mars: Martian Journal",
+          "DLC: Mars: Nick's Story",
+          "DLC: Mars: Slimy Death",
+          "DLC: Mars: The Queen is Dead!",
+          "DLC: Mars: Welcome to Mars"
+        ]
+      },
+      {
+        "dlc": "Dead Living Zombies",
+        "titles": [
+          "DLC Zombies: FertiliZer",
+          "DLC Zombies: Early ExZit Denied",
+          "DLC Zombies: Blood Zragon",
+          "DLC Zombies: Killer BeeZ",
+          "DLC Zombies: ReZolution",
+          "DLC Zombies: DeceaZed to ExZist",
+          "DLC Zombies: Gold MedaliZt"
+        ]
+      }
+    ]
+  },
+  "2369390": {
+    "name": "Far Cry 6",
+    "sections": [
+      {
+        "dlc": "Vaas: Insanity",
+        "titles": [
+          "No, I Won",
+          "I Rule This Kingdom",
+          "The 1%",
+          "This Is Your Brain",
+          "Freudian Field Day",
+          "Dear Diary",
+          "Puff, Puff, Vaas",
+          "So Much For Poetics",
+          "Self-Help",
+          "Definition of Insanity"
+        ]
+      },
+      {
+        "dlc": "Pagan: Control",
+        "titles": [
+          "True End(ing)",
+          "Mind Monarch",
+          "Pocket Money",
+          "Enlightened Monarch",
+          "Accessorizing",
+          "Early Drafts",
+          "Vanity Project",
+          "Radio is More My Thing",
+          "Min-Maxed",
+          "What's a King to a God?"
+        ]
+      },
+      {
+        "dlc": "Joseph: Collapse",
+        "titles": [
+          "A New Dawn",
+          "Crusader",
+          "Non-Profit",
+          "Pilgrimage",
+          "Prepper",
+          "Family History",
+          "False Idols",
+          "Parables",
+          "Heavenly Father",
+          "Walking the Path"
+        ]
+      },
+      {
+        "dlc": "Lost Between Worlds",
+        "titles": [
+          "Back Home",
+          "Intergalactic Mechanic",
+          "Refracted Yara",
+          "Now You're Riftin'",
+          "Flawless Clarity",
+          "Into the Void",
+          "Mighty Minotaur",
+          "Yaran National Scuba Team",
+          "Sun Striker",
+          "Demolitions Expert",
+          "Crystal Crusader"
+        ]
+      }
+    ]
+  },
+  "312660": {
+    "name": "Sniper Elite 4",
+    "sections": [
+      {
+        "dlc": "Target Führer",
+        "titles": [
+          "Albert Hall",
+          "Hot Pot",
+          "Minesweeper",
+          "STRIKE!!",
+          "The Eagle Has Landed",
+          "Total War",
+          "Down Periscope",
+          "0 Days Without Incident",
+          "Silent but Violent",
+          "Base Desires",
+          "Final Reckoning",
+          "Deja View to a Kill"
+        ]
+      },
+      {
+        "dlc": "Deathstorm Part 1: Inception",
+        "titles": [
+          "Shore Leave",
+          "All Inclusive",
+          "Karl Shot First",
+          "Save Keys to Open Doors",
+          "Knife to a Gun Fight",
+          "Heads Up",
+          "King of the World"
+        ]
+      },
+      {
+        "dlc": "Deathstorm Part 2: Infiltration",
+        "titles": [
+          "Cipher Elite",
+          "Full Marks",
+          "Faust of Fury",
+          "Debriefed",
+          "Fish-in-a-Barrel",
+          "Read This!",
+          "Untouchable"
+        ]
+      },
+      {
+        "dlc": "Deathstorm Part 3: Obliteration",
+        "titles": [
+          "Storm Chaser",
+          "Atomic",
+          "Ghost Town",
+          "I Love Science",
+          "Saving Private Reiner",
+          "Fingers off Triggers",
+          "Overkill"
+        ]
+      }
+    ]
+  },
+  "1029690": {
+    "name": "Sniper Elite 5",
+    "sections": [
+      {
+        "dlc": "Target Führer - Wolf Mountain",
+        "titles": [
+          "Führerious Repetition",
+          "Reich To The Point",
+          "From Führer Away",
+          "Covert Elimination",
+          "Alpha",
+          "Herr Today, Gone Tomorrow",
+          "Operation Foxley",
+          "Das Familienjuwel"
+        ]
+      },
+      {
+        "dlc": "Landing Force",
+        "titles": [
+          "Last Resort"
+        ]
+      },
+      {
+        "dlc": "Conqueror",
+        "titles": [
+          "Siegebreaker",
+          "Ghost of Falaise",
+          "Operation Overlord"
+        ]
+      },
+      {
+        "dlc": "Rough Landing",
+        "titles": [
+          "If You Go Down To The Woods Today",
+          "Fight Another Day",
+          "Stroll in the Woods"
+        ]
+      },
+      {
+        "dlc": "Kraken Awakes",
+        "titles": [
+          "Shipbreaker",
+          "Sink or Swim",
+          "Going Overboard"
+        ]
+      }
+    ]
+  },
+  "924970": {
+    "name": "Back 4 Blood",
+    "sections": [
+      {
+        "dlc": "Tunnels of Terror",
+        "titles": [
+          "Master Spelunker",
+          "Overwhelming Power",
+          "Totem Toter",
+          "Using Your Noggin",
+          "Unnatural Selection",
+          "Left Ventricle",
+          "Nook, or Cranny?",
+          "Unholy Grail",
+          "Precarious Perch",
+          "Backtrack",
+          "Round the Riverbend",
+          "Pipe Dream"
+        ]
+      },
+      {
+        "dlc": "Children of the Worm",
+        "titles": [
+          "Act 5 Recruit",
+          "Act 5 Veteran",
+          "Act 5 Cleaner",
+          "Act 5 Ace",
+          "Left Fork Dead End",
+          "Jar Jar Bonks",
+          "Force Majeure Claws",
+          "Who Snipes The Snipers?",
+          "Take A Bow",
+          "Smoke And Mirrors, But Without The Mirrors",
+          "Barely Made It",
+          "Duffel Brothers",
+          "Balanced Meal"
+        ]
+      },
+      {
+        "dlc": "River of Blood",
+        "titles": [
+          "Act 6 Recruit",
+          "Act 6 Veteran",
+          "Act 6 Cleaner",
+          "Act 6 Ace",
+          "TR's Secret Stash",
+          "And The LAW Won",
+          "This Is Fine",
+          "A Can Of Worms",
+          "Going For Broke",
+          "The Path To Glory",
+          "Constant Vigilance",
+          "Hard-Boiled",
+          "LAW and Hors D'oeuvres"
+        ]
+      }
+    ]
+  },
+  "1286680": {
+    "name": "Tiny Tina's Wonderlands",
+    "sections": [
+      {
+        "dlc": "Coiled Captors",
+        "titles": [
+          "Chums, Bested!",
+          "Champion of Tall Fish Tales"
+        ]
+      },
+      {
+        "dlc": "Glutton's Gamble",
+        "titles": [
+          "No More Hero Sandwiches",
+          "The Epic in Epicure"
+        ]
+      },
+      {
+        "dlc": "Molten Mirrors",
+        "titles": [
+          "Off the Hook",
+          "Destroyer of Chains"
+        ]
+      },
+      {
+        "dlc": "Shattering Spectreglass",
+        "titles": [
+          "Nothing to Fear",
+          "Avenger of Lost Souls"
+        ]
+      }
+    ]
+  },
+  "612880": {
+    "name": "Wolfenstein II: The New Colossus",
+    "sections": [
+      {
+        "dlc": "The Freedom Chronicles - Episode 1",
+        "titles": [
+          "First Down",
+          "Down at the Half",
+          "Touchdown",
+          "Read the Defense",
+          "Signing Bonus",
+          "First Team Soldier",
+          "All-Pro Warrior",
+          "Laboratory Expert",
+          "Nightmare Expert",
+          "Venusian Expert"
+        ]
+      },
+      {
+        "dlc": "The Freedom Chronicles - Episode 2",
+        "titles": [
+          "Back in the Field",
+          "Cut! Cut! Cut!",
+          "Dunked",
+          "Investigation Complete",
+          "California Gold",
+          "Expert Spy",
+          "Ultimate Spy",
+          "Sacramento Medalist",
+          "Hollywood Medalist",
+          "Lunar Medalist"
+        ]
+      },
+      {
+        "dlc": "The Freedom Chronicles - Episode 3",
+        "titles": [
+          "Homecoming",
+          "Ticket Punched",
+          "Hero's Journey",
+          "Intel Acquired",
+          "Stipend Gained",
+          "Army Vet",
+          "Super Soldier",
+          "Alaskan Expert",
+          "Kodiak Expert",
+          "Sub Expert"
+        ]
+      }
+    ]
+  },
+  "208650": {
+    "name": "Batman: Arkham Knight",
+    "sections": [
+      {
+        "dlc": "Batman Classic TV Series Batmobile Pack",
+        "titles": [
+          "Joy Ride"
+        ]
+      },
+      {
+        "dlc": "1989 Movie Batmobile Pack",
+        "titles": [
+          "Street Demonz"
+        ]
+      },
+      {
+        "dlc": "Red Hood Story Pack",
+        "titles": [
+          "Under The Red Hood"
+        ]
+      },
+      {
+        "dlc": "Harley Quinn Story Pack",
+        "titles": [
+          "Cuckoo for Incarceration"
+        ]
+      },
+      {
+        "dlc": "A Matter of Family",
+        "titles": [
+          "A Blade of Memory",
+          "A House Made of Spun Glass",
+          "A Fire in the Heavens",
+          "The Laughing Fish!",
+          "A Courtship of Razors",
+          "Ambush",
+          "Weird War Tales",
+          "All Snug in Their Beds"
+        ]
+      },
+      {
+        "dlc": "GCPD Lockdown",
+        "titles": [
+          "Rough Justice"
+        ]
+      },
+      {
+        "dlc": "2008 Tumbler Batmobile Pack",
+        "titles": [
+          "Gangland Express"
+        ]
+      },
+      {
+        "dlc": "Catwoman's Revenge",
+        "titles": [
+          "The Cat Came Back"
+        ]
+      },
+      {
+        "dlc": "A Flip of a Coin",
+        "titles": [
+          "Succession Plans"
+        ]
+      },
+      {
+        "dlc": "2016 Batman v Superman Batmobile Pack",
+        "titles": [
+          "The World's Finest"
+        ]
+      },
+      {
+        "dlc": "Season of Infamy: Most Wanted Expansion",
+        "titles": [
+          "The Demon Lives Again!",
+          "Daughter Of The Demon!",
+          "Ashes to Ashes",
+          "The Scene of the Crime",
+          "Head Games",
+          "In Storybook Endings",
+          "Cold Case",
+          "Out in the Cold",
+          "The Resurrection and the Life",
+          "The Beast Beneath",
+          "Breaking the Skin",
+          "Evolution"
+        ]
+      },
+      {
+        "dlc": "Original Arkham Batmobile",
+        "titles": [
+          "Life After Death"
+        ]
+      },
+      {
+        "dlc": "Crime Fighter Challenge Pack #6",
+        "titles": [
+          "What the Butler Saw",
+          "Secrets of the Batcave",
+          "Silent Night, Deadly Night",
+          "Eternal",
+          "The Chill in the Air",
+          "The Curtain Falls",
+          "Requiem for a Killer"
+        ]
+      }
+    ]
+  },
+  "391220": {
+    "name": "Rise of the Tomb Raider",
+    "sections": [
+      {
+        "dlc": "Endurance Mode",
+        "titles": [
+          "Master Archaeologist",
+          "Raider",
+          "Skillful Raider",
+          "Fast Reflexes",
+          "Well Done",
+          "Still Tastes Good",
+          "Nope",
+          "Vacation",
+          "Great Haul",
+          "Happy Camper",
+          "Nature Retreat",
+          "Great Outdoors",
+          "One Way to Do It",
+          "Who Needs a Map?",
+          "Archaeologist"
+        ]
+      },
+      {
+        "dlc": "Cold Darkness Awakened",
+        "titles": [
+          "Uncovering the Truth",
+          "Give a Man a Fire",
+          "Armed For Bear",
+          "Spinning Leaf",
+          "Legendary Gunsmith",
+          "To the Rescue",
+          "Perfectionist",
+          "Epidemiologist",
+          "An Ocean in Storm",
+          "Combat Specialist"
+        ]
+      },
+      {
+        "dlc": "20 Year Celebration Pack",
+        "titles": [
+          "Complete Family History",
+          "Enter the Nightmare",
+          "Fight the Fear",
+          "Home Raider",
+          "Key to the Past",
+          "Legacy",
+          "Master Detective",
+          "Meet the Crofts",
+          "Relic Hunter",
+          "Sweet Dreams",
+          "A Feast for Two",
+          "A Dinner for Two",
+          "A Snack for Two",
+          "Adventure Friends",
+          "Adventure Besties",
+          "Sisters of Artemis",
+          "Sisters of Athena",
+          "Team Survival",
+          "Pick-Me-Up",
+          "No One Left Behind",
+          "Get Away from Her!",
+          "Bonding Time",
+          "Alone Time",
+          "Communication Skills",
+          "Master and Apprentice",
+          "For the Night is Dark",
+          "Teamwork",
+          "\"Teamwork\"",
+          "Say \"Aaah\"",
+          "Extreme Survivor"
+        ]
+      },
+      {
+        "dlc": "Baba Yaga: The Temple of the Witch",
+        "titles": [
+          "Fond Farewell",
+          "Hide and Seek",
+          "Abandon All Hope",
+          "A Moment of Clarity",
+          "Amateur Chemist",
+          "Last Ride of the Witch House",
+          "Truth Behind the Myth",
+          "Vasilisa's Lanterns",
+          "The Witch Bottles",
+          "Season of the Witch",
+          "Complete History of Witchcraft",
+          "Witch-Hunt",
+          "Witch Trials",
+          "Witchcraft for Beginners",
+          "Witch's Wardrobe",
+          "Servant of the Witch",
+          "Persuasive Argument",
+          "Bravo's Legacy",
+          "Demon in the Dark",
+          "The Wraith of Siberia",
+          "Henny Penny",
+          "Why the Chicken Crossed the Vale"
+        ]
+      }
+    ]
+  },
+  "241930": {
+    "name": "Middle-earth: Shadow of Mordor",
+    "sections": [
+      {
+        "dlc": "Lord of the Hunt",
+        "titles": [
+          "A Short Introduction",
+          "The Most Dangerous Game",
+          "Jaws of Shadow",
+          "Wretched Retch",
+          "Ghûls Gone Wild",
+          "Rattle the Hive",
+          "O Mother, Where Art Thou?",
+          "I Had To Put Him Down",
+          "The Flames Make It Go Faster",
+          "Nom Nom Nom!",
+          "Hot Flashes",
+          "The Collector",
+          "The Hunt is my Mistress"
+        ]
+      },
+      {
+        "dlc": "The Bright Lord",
+        "titles": [
+          "Betrayed",
+          "The Scouring of Mordor",
+          "Burning Shadow",
+          "Dominion",
+          "Battle Forged",
+          "From Shadow to Shadow",
+          "The Silver Fist",
+          "Eregion Reforged",
+          "Beyond Epic",
+          "Lord of the Ring"
+        ]
+      }
+    ]
+  },
+  "447040": {
+    "name": "Watch_Dogs 2",
+    "sections": [
+      {
+        "dlc": "Human Conditions",
+        "titles": [
+          "Nanotriumph",
+          "Not the Pizza Guy",
+          "The Score of Your Life"
+        ]
+      },
+      {
+        "dlc": "Human Conditions Update",
+        "titles": [
+          "Prize Catch"
+        ]
+      },
+      {
+        "dlc": "No Compromise",
+        "titles": [
+          "That Escalated Quickly"
+        ]
+      },
+      {
+        "dlc": "Showd0wn",
+        "titles": [
+          "It's the Final Showd0wn"
+        ]
+      }
+    ]
+  },
+  "2221920": {
+    "name": "Immortals Fenyx Rising",
+    "sections": [
+      {
+        "dlc": "A New God",
+        "titles": [
+          "Better Luck Next Time",
+          "Putting in Overtime",
+          "Overblessed",
+          "Tested and Approved",
+          "Wardrobe Warrior",
+          "Zoomies"
+        ]
+      },
+      {
+        "dlc": "Myths of the Eastern Realm",
+        "titles": [
+          "The Goddess of Creation",
+          "The Last Warlord",
+          "Divine",
+          "Stuff of Legends",
+          "Lighter Than Air",
+          "Balanced"
+        ]
+      },
+      {
+        "dlc": "The Lost Gods",
+        "titles": [
+          "The Ultimate Price",
+          "Opportunist",
+          "Full House",
+          "Masochist",
+          "Stomp-A-Mole",
+          "Ash the Leech"
+        ]
+      }
+    ]
+  },
+  "337000": {
+    "name": "Deus Ex: Mankind Divided",
+    "sections": [
+      {
+        "dlc": "System Rift",
+        "titles": [
+          "Extract the Data…",
+          "Expose the Truth!",
+          "Murder He Wrote",
+          "Help Desk",
+          "Go Figure",
+          "Knock Knock",
+          "Too Hot to Handle",
+          "Clean Sweep"
+        ]
+      },
+      {
+        "dlc": "A Criminal Past",
+        "titles": [
+          "A Criminal Past",
+          "Winners Don't Use Drugs (or Biocells)",
+          "Code of Conduct",
+          "Don't Reach, Kid",
+          "Smooth Like Soap",
+          "Objection!",
+          "Quid Pro Quo",
+          "Dressed for the Occasion",
+          "A Just Cause",
+          "Umlauts or no Umlauts"
+        ]
+      },
+      {
+        "dlc": "Breach",
+        "titles": [
+          "Data Disciple",
+          "Data Detective",
+          "Data Expert",
+          "Data Master",
+          "Hourglass",
+          "Ashes to Ashes",
+          "Excess Baggage Fees",
+          "Data Emperor",
+          "The 40-Yard Digital Dash",
+          "A Heist of Olympic Proportions",
+          "Camera, Action, Red-Handed",
+          "Bad Sector",
+          "Fire Sale",
+          "Burning Neodymium",
+          "Not The Rippers You Are Looking For",
+          "Now I'm Feeling A Little Motivated",
+          "You're Not Worthy As My Opponent"
+        ]
+      }
+    ]
+  },
+  "360430": {
+    "name": "Mafia III: Definitive Edition",
+    "sections": [
+      {
+        "dlc": "Faster, Baby!",
+        "titles": [
+          "Another Brother Falls",
+          "Kickin' Up Dust",
+          "Ain't Nowhere Safer",
+          "Concerned Citizens",
+          "Herbalist",
+          "Mr. Green Thumb",
+          "That Good Connect",
+          "Campaign Strategy",
+          "Danger Close",
+          "Trap Game Strong"
+        ]
+      },
+      {
+        "dlc": "Stones Unturned",
+        "titles": [
+          "Creature of Habit",
+          "Devotchka",
+          "Big Money",
+          "Aid and Comfort",
+          "There Are No Dominos",
+          "Operation: Deep Sleep",
+          "Did I Forget Something?",
+          "Big Fat Party Animal",
+          "Skip Trace",
+          "Spotter"
+        ]
+      },
+      {
+        "dlc": "Sign of the Times",
+        "titles": [
+          "A Little Closure",
+          "Covered in Blood",
+          "Haunted Places",
+          "…Worse Than Dying",
+          "Barkeep",
+          "Amateur Bouncer",
+          "Pour Sammy!",
+          "Pop, Pop",
+          "Blade of Death",
+          "Street Rocket"
+        ]
+      }
+    ]
+  },
+  "307690": {
+    "name": "Sleeping Dogs: Definitive Edition",
+    "sections": [
+      {
+        "dlc": "Nightmare in North Point",
+        "titles": [
+          "Pet Cemetery",
+          "I Can Haz Banishment",
+          "Ghosts and Stuff",
+          "Cursed Gold",
+          "Hell Money"
+        ]
+      },
+      {
+        "dlc": "Year of the Snake",
+        "titles": [
+          "Bomb Squad",
+          "Cult Master",
+          "Hong Kong's Finest",
+          "Goodie Monster"
+        ]
+      }
+    ]
+  },
+  "480490": {
+    "name": "Prey",
+    "sections": [
+      {
+        "dlc": "Mooncrash",
+        "titles": [
+          "Galaxy Brain",
+          "Squad Goals",
+          "Cryptomancer",
+          "Psychostatic Efficiency",
+          "Quantum Leap",
+          "I'm Your Biggest Fan",
+          "Apex Predator",
+          "Three-Body Problem",
+          "Contract Fulfilled",
+          "No One Left Behind"
+        ]
+      }
+    ]
+  },
+  "268050": {
+    "name": "The Evil Within",
+    "sections": [
+      {
+        "dlc": "The Assignment",
+        "titles": [
+          "Prank Call",
+          "Clutch!",
+          "All You Need is Axe",
+          "Death Grip",
+          "A Different Beginning",
+          "Not as it Seems",
+          "Doctor's Notes",
+          "A Piece of My Past",
+          "A Warning",
+          "Not Afraid of the Dark"
+        ]
+      },
+      {
+        "dlc": "The Consequence",
+        "titles": [
+          "Fumbling in the Dark",
+          "A Real Hero",
+          "There Will Not Be Blood",
+          "Stick to the Script",
+          "Things Fall Apart",
+          "Where Do We Go From Here?",
+          "It's All Your Fault",
+          "Becoming an Agent",
+          "This is Just the Beginning",
+          "None More Dark"
+        ]
+      },
+      {
+        "dlc": "The Executioner",
+        "titles": [
+          "Nosy Parent",
+          "Cruel and Unusual",
+          "I Might Close Early",
+          "Krimson Chainsaw Massacre",
+          "Trapper and Keeper",
+          "Got to Destroy the Brain",
+          "Home Invasion",
+          "The Craftsman's Tools",
+          "I've Got Box of Steel",
+          "You Had This Coming"
+        ]
+      }
+    ]
+  },
+  "617290": {
+    "name": "Remnant: From the Ashes",
+    "sections": [
+      {
+        "dlc": "Swamps of Corsus",
+        "titles": [
+          "Fall of the Iskal",
+          "Survivor",
+          "Dominator",
+          "Fashion!",
+          "Fashion is Danger"
+        ]
+      },
+      {
+        "dlc": "Subject 2923",
+        "titles": [
+          "Nemesis",
+          "Other Voices",
+          "Girl in the Snow",
+          "Hard Bargain",
+          "Lockdown"
+        ]
+      }
+    ]
+  },
+  "1282100": {
+    "name": "Remnant II",
+    "sections": [
+      {
+        "dlc": "The Awakened King",
+        "titles": [
+          "Regicide",
+          "A Foul Feast",
+          "Succession",
+          "Master of the Dark Arts",
+          "You Shall Pass"
+        ]
+      },
+      {
+        "dlc": "The Forgotten Kingdom",
+        "titles": [
+          "Requiem of the Forgotten Kingdom",
+          "Thank You For Being a Friend",
+          "The Burden Hardest to Bear",
+          "Master of Elements",
+          "Triple Takeover"
+        ]
+      },
+      {
+        "dlc": "The Dark Horizon",
+        "titles": [
+          "The Ultimate Doom",
+          "The Master Builder",
+          "B.O.T.",
+          "Master of Technology",
+          "Still Not a Janitor"
+        ]
+      }
+    ]
+  },
+  "1448440": {
+    "name": "Wo Long: Fallen Dynasty",
+    "sections": [
+      {
+        "dlc": "Battle of Zhongyuan",
+        "titles": [
+          "Paragon of Brute Strength",
+          "The Hour of Advancement",
+          "Death of Elai",
+          "The Guileless Tiger",
+          "Illusions of Taiping Taoism",
+          "Tactical Prodigy",
+          "The Unscrupulous Hero",
+          "Dominator of Zhongyuan",
+          "Don't Think, Feel",
+          "Chasing the Wind",
+          "The Sage Pauses when Guests Call",
+          "Fan of Shitieshou",
+          "Beware of Fire!"
+        ]
+      },
+      {
+        "dlc": "Conqueror of Jiangdong",
+        "titles": [
+          "Avast Ye!",
+          "Sharpen Your Sword",
+          "Ambition of the Brave",
+          "The Tiger Roars",
+          "Eyes of Blue and Beard of Red",
+          "Inheritor of the Tiger's Blood",
+          "Overlord's Achievement",
+          "Art of Swordsmanship",
+          "Kunpeng's Flight",
+          "Tiger's Subordinates",
+          "Shitieshou Maniac",
+          "Fireship Attack",
+          "Watchful Tiger"
+        ]
+      },
+      {
+        "dlc": "Upheaval in Jingxiang",
+        "titles": [
+          "Full of Youthful Vigor",
+          "The Forlorn Swordsman",
+          "Rotten Bones in the Crypt",
+          "Once an Unruly Girl",
+          "The Preeminent Warrior",
+          "Lord of Benevolence",
+          "Benefactor of Jing Province",
+          "Whip of the Heaven",
+          "A Meteoric Rise",
+          "Heroes Gather",
+          "Maniac of Shitieshou",
+          "Premonition of War",
+          "The Dark Clouds Part"
+        ]
+      }
+    ]
+  },
+  "1325200": {
+    "name": "Nioh 2 – The Complete Edition",
+    "sections": [
+      {
+        "dlc": "The Tengu's Disciple",
+        "titles": [
+          "A Kindred Light",
+          "The Will to Fight",
+          "Casting Out the Shadows",
+          "Kodama General",
+          "Splitstaff Master",
+          "Poetry in Motion",
+          "Spa Addict",
+          "Sundering Arrows",
+          "Heretical Glow",
+          "Tengu Crusher",
+          "Demonic Parade-Goer"
+        ]
+      },
+      {
+        "dlc": "Darkness in the Capital",
+        "titles": [
+          "The Demon and the Phoenix",
+          "Guardian of the Gate",
+          "What Must Be Done",
+          "Kodama Pathfinder",
+          "Fist Master",
+          "The Flame That Lights the Darkness",
+          "Spa Fanatic",
+          "The Ultimate Recognition",
+          "Tsuchigumo Exterminated",
+          "Behind the Bamboo Blinds",
+          "True Atonement"
+        ]
+      },
+      {
+        "dlc": "The First Samurai",
+        "titles": [
+          "All Things Begin",
+          "A Dream of Peace",
+          "Spirit Guide",
+          "Cleansing Caskmaster",
+          "Scent of Danger",
+          "Spa Connoisseur",
+          "A Friend Indeed",
+          "The Demons' Den",
+          "Way of the Vanquisher",
+          "Honoring the Dead",
+          "The Path We've Taken"
+        ]
+      }
+    ]
+  },
+  "238320": {
+    "name": "Outlast",
+    "sections": [
+      {
+        "dlc": "Whistleblower",
+        "titles": [
+          "GAS LEAKER",
+          "SHOCKER",
+          "WHISTLEBLOWER",
+          "BOWELWHISTLER",
+          "ARCHIVIST",
+          "LEGACY"
+        ]
+      }
+    ]
+  },
+  "883710": {
+    "name": "Resident Evil 2",
+    "sections": [
+      {
+        "dlc": "The Ghost Survivors",
+        "titles": [
+          "Hell of a Sheriff",
+          "Got 'Em"
+        ]
+      },
+      {
+        "dlc": "Another Survivor",
+        "titles": [
+          "Chasing Jill"
+        ]
+      }
+    ]
+  },
+  "1259420": {
+    "name": "Days Gone",
+    "sections": [
+      {
+        "dlc": "Survival Mode",
+        "titles": [
+          "Surviving is Living",
+          "Days Gone in 60 Seconds"
+        ]
+      },
+      {
+        "dlc": "Challenge Mode",
+        "titles": [
+          "Participation Award",
+          "Second (the) Best",
+          "Golden Boy",
+          "I Make This Look Good",
+          "Worthy",
+          "Gold Team Rules",
+          "You Done Good, Kid",
+          "Dolla Dolla Bills, Y'all",
+          "Lost & Damned",
+          "Gotta Patch 'Em All"
+        ]
+      },
+      {
+        "dlc": "Broken Road DLC",
+        "titles": [
+          "More Freakers, More Problems",
+          "I'm On Top of the World",
+          "Freakshow",
+          "Survivor",
+          "Dead Don't Ride",
+          "Sarah's Gift"
+        ]
+      }
+    ]
+  },
+  "495420": {
+    "name": "State of Decay 2: Juggernaut Edition",
+    "sections": [
+      {
+        "dlc": "Daybreak",
+        "titles": [
+          "That was it? This is easy.",
+          "Magnificent Seven",
+          "The Pledge",
+          "Day Broken",
+          "Just a Nibble",
+          "Sleep All Day, Out All Night",
+          "Guilty Spark",
+          "That Byte Looks Infected",
+          "The Turn",
+          "Time's Up",
+          "The Infinite Sea",
+          "Human Contact",
+          "Never Forget the Medic",
+          "We Don't Need No Education",
+          "The Moral High Ground is Mine",
+          "Conservation of Splatter",
+          "I Was All By Myself",
+          "Be My Bodyguard",
+          "Flawless Victory",
+          "Forgot My Breaches",
+          "Hoard Mode",
+          "Get Used to Disappointment",
+          "Green Talon",
+          "Insourcing",
+          "Cargo Cult",
+          "My Own Private Army",
+          "Shut Up"
+        ]
+      },
+      {
+        "dlc": "Heartland",
+        "titles": [
+          "They Grow 'Em Big Around Here",
+          "Hunting the Hunters",
+          "Trumbull Valley Choir",
+          "Tear Down That Wall",
+          "Two Heartlands Beat As One",
+          "Such Wonderful Toys",
+          "Max Would Be Proud",
+          "Full House",
+          "The City-Raised Farmer",
+          "The Crafty Scoundrel",
+          "The Eager Inventor",
+          "The Lonely Survivor",
+          "The Grumpy Hunter",
+          "The Shy Maker",
+          "The Desperate Husband",
+          "The Mournful Father",
+          "The Helpful Hacker",
+          "The Last Soldier",
+          "Heal Thyself",
+          "Playing Doctor",
+          "CLEO Can You Hear Me?",
+          "Undeadly Efficiency",
+          "Heartlandia",
+          "How Red Was Our Valley",
+          "Plot Armor",
+          "Shots in the Dark",
+          "The Walls Came Tumbling Down"
+        ]
+      },
+      {
+        "dlc": "Homecoming",
+        "titles": [
+          "Lily, We're Home",
+          "You're So Fine You Blow My Mind"
+        ]
+      }
+    ]
+  },
+  "227300": {
+    "name": "Euro Truck Simulator 2",
+    "sections": [
+      {
+        "dlc": "Scandinavia",
+        "titles": [
+          "Volvo Trucks Lover",
+          "Scania Trucks Lover",
+          "Sailor",
+          "Whatever Floats Your Boat",
+          "Cattle Drive",
+          "Sightseer",
+          "Miner",
+          "Aquaphobia"
+        ]
+      },
+      {
+        "dlc": "Vive La France!",
+        "titles": [
+          "Bon Voyage!",
+          "Landmark Tour",
+          "Go Nuclear!",
+          "Check-in, Check-out",
+          "Gas Must Flow!",
+          "All Around the Isle of Beauty"
+        ]
+      },
+      {
+        "dlc": "Italia",
+        "titles": [
+          "Imperator",
+          "True Sicilian",
+          "Captain",
+          "Mind the Lava",
+          "Many Roads Lead to Rome",
+          "Michelangelo",
+          "All Around the Blue Island"
+        ]
+      },
+      {
+        "dlc": "Beyond the Baltic Sea",
+        "titles": [
+          "Baltic Tourist",
+          "Grand Tour",
+          "Exclave Transit",
+          "Concrete Jungle",
+          "Industry Standard",
+          "Like a Farmer"
+        ]
+      },
+      {
+        "dlc": "Road to the Black Sea",
+        "titles": [
+          "Balkan Explorer",
+          "Ranger",
+          "Ferryman",
+          "Taking the Scenic Route",
+          "Turkish Delight",
+          "Along the Black Sea",
+          "Orient Express"
+        ]
+      },
+      {
+        "dlc": "Iberia",
+        "titles": [
+          "Conquistador",
+          "Let's Get Shipping",
+          "Taste the Sun",
+          "Fleet Builder",
+          "Iberian Pilgrimage",
+          "Grand Tour Guide"
+        ]
+      },
+      {
+        "dlc": "West Balkans",
+        "titles": [
+          "Road to the Adriatics",
+          "Grand Adventurer",
+          "Through the Serpentines",
+          "Holiday Coastline",
+          "Going Camping"
+        ]
+      },
+      {
+        "dlc": "Greece",
+        "titles": [
+          "Odyssean Voyager",
+          "Sights and Legends",
+          "All Inclusive",
+          "Gift of Athena",
+          "Temple Worthy"
+        ]
+      },
+      {
+        "dlc": "Heavy Cargo Pack",
+        "titles": [
+          "Time for Big Hauling",
+          "Keep Calm and Haul Heavy",
+          "You Bet I Can Park It!",
+          "No Pain No Gain",
+          "I Thought This Should Be Heavy?!"
+        ]
+      },
+      {
+        "dlc": "Special Transport",
+        "titles": [
+          "Size Matters",
+          "The Bigger the Better",
+          "Driver Exceptionnel",
+          "Not a Big Problem",
+          "Giant",
+          "Big Brother",
+          "Not a Canoe",
+          "Mass-to-don"
+        ]
+      }
+    ]
+  },
+  "270880": {
+    "name": "American Truck Simulator",
+    "sections": [
+      {
+        "dlc": "New Mexico",
+        "titles": [
+          "The Land of Enchantment",
+          "Truck Stop Tour",
+          "Forest Shortcut",
+          "1881",
+          "Sky Delivery"
+        ]
+      },
+      {
+        "dlc": "Oregon",
+        "titles": [
+          "The Beaver State",
+          "Uplifting",
+          "Lumberjack",
+          "Travel Oregon",
+          "Cabbage to Cabbage"
+        ]
+      },
+      {
+        "dlc": "Washington",
+        "titles": [
+          "The Evergreen State",
+          "Steel Wings",
+          "Keep Sailing",
+          "Terminal Terminus",
+          "Seattle Mole",
+          "Ferry Tales",
+          "Over the Top",
+          "Travel Washington"
+        ]
+      },
+      {
+        "dlc": "Utah",
+        "titles": [
+          "Beehive State",
+          "This One Is Mine!",
+          "It's Something",
+          "Some Like It Salty",
+          "Pump It Up"
+        ]
+      },
+      {
+        "dlc": "Idaho",
+        "titles": [
+          "Gem State",
+          "Grown in Idaho",
+          "Along the Snake River",
+          "The Director",
+          "45th Parallel"
+        ]
+      },
+      {
+        "dlc": "Colorado",
+        "titles": [
+          "The Centennial State",
+          "Million Dollar Highway",
+          "Cruising High Below",
+          "Energy From Above",
+          "Gold Rush",
+          "Up and Away",
+          "Four Corners"
+        ]
+      },
+      {
+        "dlc": "Wyoming",
+        "titles": [
+          "The Equality State",
+          "Over Plains and Mountains",
+          "Population 1",
+          "Big Boy",
+          "Buffalo Bill"
+        ]
+      },
+      {
+        "dlc": "Montana",
+        "titles": [
+          "The Last Best Place",
+          "Big Sky Country",
+          "Zero Waste",
+          "Power On!",
+          "Major Miner"
+        ]
+      },
+      {
+        "dlc": "Texas",
+        "titles": [
+          "The Lone Star State",
+          "Big Country Views",
+          "Avid Historian",
+          "Shoreside Delivery",
+          "Farm Away",
+          "Cotton Bloom"
+        ]
+      },
+      {
+        "dlc": "Oklahoma",
+        "titles": [
+          "The Sooner State",
+          "Can Do!",
+          "School Bus Capital",
+          "Big Wheels Keep On Turning"
+        ]
+      },
+      {
+        "dlc": "Kansas",
+        "titles": [
+          "The Sunflower State",
+          "Wheat State Explorer",
+          "Air Capital of the World",
+          "Can you Keep a Secret?",
+          "Grain of Salt"
+        ]
+      },
+      {
+        "dlc": "Nebraska",
+        "titles": [
+          "Cornhusker State",
+          "Nebraska Explorer",
+          "Vehicle Dealer",
+          "Agriculture Expert"
+        ]
+      },
+      {
+        "dlc": "Arkansas",
+        "titles": [
+          "The Natural State",
+          "I Saw Arkansas",
+          "Paper Trail",
+          "Spa City"
+        ]
+      }
+    ]
+  },
+  "268500": {
+    "name": "XCOM 2",
+    "sections": [
+      {
+        "dlc": "Alien Hunters",
+        "titles": [
+          "A Forbidden Experiment",
+          "Viper Vanquisher",
+          "Berserker Breaker",
+          "Archon Annihilator",
+          "Kingslayer",
+          "Deadly Arsenal",
+          "Now I Am The Master",
+          "Enemy Adopted",
+          "Regicide",
+          "Not Throwing Away My Shot"
+        ]
+      },
+      {
+        "dlc": "Shen's Last Gift",
+        "titles": [
+          "A Torch Passed",
+          "Our New Overlords",
+          "Rise of the Robots",
+          "Matter Over Mind",
+          "Running on Fumes",
+          "Bells and Whistles",
+          "Always be Shooting",
+          "Axles to Axles, Bolts to Bolts",
+          "Just Like Dad Used To Make",
+          "Make 'em go Boom"
+        ]
+      },
+      {
+        "dlc": "War of the Chosen",
+        "titles": [
+          "A New Alliance",
+          "A Rival Silenced",
+          "Zombies in a Barrel",
+          "Born in the Darkness",
+          "Circle of Psi",
+          "Can't Stop the Fighting",
+          "It Takes Two",
+          "Weary Warriors",
+          "Fully Operational Resistance",
+          "No One Left Behind"
+        ]
+      }
+    ]
+  },
+  "535930": {
+    "name": "Two Point Hospital",
+    "sections": [
+      {
+        "dlc": "Bigfoot",
+        "titles": [
+          "High Altitude Health Service",
+          "The New Gold Standard",
+          "Now Even Cheesier",
+          "De-Lux Suite",
+          "Furry Good Review"
+        ]
+      },
+      {
+        "dlc": "Pebberley Island",
+        "titles": [
+          "Curing Spree",
+          "The (Second) New Gold Standard",
+          "Busman's Holiday",
+          "Life, the Universe and Everything",
+          "Symbiosis"
+        ]
+      },
+      {
+        "dlc": "Close Encounters",
+        "titles": [
+          "The (Third) New Gold Standard",
+          "Rose Amongst The Pigeons",
+          "Animation & Sanitation",
+          "Kissed by a Nurse",
+          "Stealthily Healthily"
+        ]
+      },
+      {
+        "dlc": "Off the Grid",
+        "titles": [
+          "Vote Windsock",
+          "The (Fourth) New Gold Standard",
+          "Greener Grass",
+          "Environmentally Friendliest",
+          "First Catch Your Plant"
+        ]
+      },
+      {
+        "dlc": "Culture Shock",
+        "titles": [
+          "Character Development",
+          "Good VIBErations",
+          "Sick-in-the-Mud",
+          "The (Fifth) New Gold Standard",
+          "Arts & Plaster Casts"
+        ]
+      },
+      {
+        "dlc": "A Stitch in Time",
+        "titles": [
+          "The (Sixth) New Gold Standard",
+          "Days of Suture Past",
+          "Besterizer",
+          "Swiss Cheese Hospital",
+          "De-Light Saving Time"
+        ]
+      },
+      {
+        "dlc": "Speedy Recovery",
+        "titles": [
+          "The (Seventh) New Gold Standard",
+          "Intensive Car Unit",
+          "You Got All The Best Lines",
+          "It's a Wind-up",
+          "Diversified Portaloo"
+        ]
+      }
+    ]
+  },
+  "813780": {
+    "name": "Age of Empires II: Definitive Edition",
+    "sections": [
+      {
+        "dlc": "Lords of the West",
+        "titles": [
+          "The English Justinian",
+          "The Good, the Bold, and the Fearless",
+          "Haute Culture",
+          "Unchivalrous Pragmatist",
+          "Throne Thief",
+          "Malleus Scotorum",
+          "No Wheels",
+          "A Second Hastings",
+          "Shut Up La Hire!",
+          "Self-Made Man",
+          "Haute, Haute, brief candle!",
+          "Italy Jones and the First Crusade",
+          "Burgundian Victory",
+          "Sicilian Victory",
+          "Golden Spurs",
+          "Tour d'Italie"
+        ]
+      },
+      {
+        "dlc": "Dawn of the Dukes",
+        "titles": [
+          "Bond of Brothers",
+          "Tolerant Piety",
+          "Scattered Horde",
+          "Mint Condition",
+          "Star of the Poles",
+          "Protector of the Realm",
+          "No Baggage",
+          "No Quarter",
+          "Man of the Chalice",
+          "Malevolent Marauder",
+          "Zizkov Hill",
+          "Against All",
+          "Bohemian Victory",
+          "Polish Victory",
+          "Rhapsody of the Bohemians",
+          "Fast Food"
+        ]
+      },
+      {
+        "dlc": "Dynasties of India",
+        "titles": [
+          "The Persian Tiger",
+          "Never Trust a Campaign AI",
+          "An Offer You Khan't Refuse",
+          "The Renovator",
+          "Like Father, Like Son",
+          "No Rest for the Wicked",
+          "Eye of the Tiger",
+          "No Wonder You Won",
+          "Won't You Take Me by the Hand",
+          "Huna Join Me?",
+          "Construction Cancellation",
+          "Parinirvana",
+          "Raja of the People",
+          "Hopeless Romantic",
+          "Inspiring Poet",
+          "Bengali Victory",
+          "Dravidian Victory",
+          "Gurjara Victory",
+          "Face My Ratha",
+          "King of the Seas",
+          "Forged in the Heat of Battle"
+        ]
+      },
+      {
+        "dlc": "Return of Rome",
+        "titles": [
+          "The God of War",
+          "Not Cutting Corners",
+          "Expedited Delivery",
+          "Ur Out of Here",
+          "Back to Square One",
+          "What Would Alexander Have Done?",
+          "Greece'd Lightning",
+          "The Best Defense...",
+          "Optimus Princeps",
+          "Are You Not Entertained?",
+          "I Am Legion",
+          "You Have No Power Here!",
+          "Roman Victory",
+          "Assyrian Victory",
+          "Babylonian Victory",
+          "Carthaginian Victory",
+          "Choson Victory",
+          "Egyptian Victory",
+          "Greek Victory",
+          "Hittite Victory",
+          "Lac Viet Victory",
+          "Macedonian Victory",
+          "Minoan Victory",
+          "Palmyran Victory",
+          "Persian Victory",
+          "Phoenician Victory",
+          "Shang Victory",
+          "Sumerian Victory",
+          "Yamato Victory",
+          "Ride for Ruin!",
+          "Calm, Cool, and Collected",
+          "Agile as a Sparrow",
+          "I Wonder Why I Did That?",
+          "Forged in Iron",
+          "Chariotable Numbers",
+          "Builder of Civilizations",
+          "Tactical Retreat",
+          "Philhellene",
+          "Law Maker"
+        ]
+      },
+      {
+        "dlc": "The Mountain Royals",
+        "titles": [
+          "Call Me Ismail",
+          "Sneak Attack",
+          "Landslide Election",
+          "I Ain't 'Fraid of No Guns",
+          "Lord of the Mountains",
+          "Bounty Hunter",
+          "Raiding Party!",
+          "Church Sanctuary",
+          "Georgia On My Mind",
+          "Game's Over Yury",
+          "Auntie Dearest",
+          "Alexandra the Great",
+          "Armenian Victory",
+          "Georgian Victory"
+        ]
+      },
+      {
+        "dlc": "Chronicles: Battle for Greece",
+        "titles": [
+          "Nemesis",
+          "Enter the Epic",
+          "Leader of Men",
+          "Fight in the Shade",
+          "First Citizen",
+          "All Accounted For",
+          "A Suitable Satrap",
+          "Friend of Artemisia",
+          "The Great King's Wrath",
+          "Marathonomachos",
+          "Admirable Admiral",
+          "Thundering Zeus!",
+          "Friend of the Helots",
+          "Tomb Raider",
+          "Sack and Burn",
+          "Crisis Management",
+          "Blockade Breaker",
+          "Philolacon",
+          "Reject the Regent",
+          "Combined Arms",
+          "By Ahuramazda's Grace",
+          "Political Animal",
+          "Promachos",
+          "Achaemenid Victory",
+          "Athenian Victory",
+          "Spartan Victory"
+        ]
+      },
+      {
+        "dlc": "Chronicles: Alexander the Great",
+        "titles": [
+          "The Great",
+          "More Danger, More Glory",
+          "Basileus",
+          "Blood in the Streets",
+          "An Army Marches on its Stomach",
+          "Alexandria Eschate",
+          "Amphibious Assault",
+          "Chokehold",
+          "Indica",
+          "Sing, Goddess, the Wrath of Alexander",
+          "Macedonian Victory (Chronicles)",
+          "Thracian Victory",
+          "Puru Victory"
+        ]
+      }
+    ]
+  },
+  "255710": {
+    "name": "Cities: Skylines",
+    "sections": [
+      {
+        "dlc": "After Dark",
+        "titles": [
+          "Leisure Suites",
+          "Playing With The Boys",
+          "Prison Break",
+          "1001 Nights"
+        ]
+      },
+      {
+        "dlc": "Snowfall",
+        "titles": [
+          "Brrr!",
+          "Get Your Snowshoes Ready!",
+          "Here's A Tram",
+          "I Love Trams!",
+          "Are They Naked In There?",
+          "It's Wintertime!",
+          "Speed up!",
+          "The Plowmaster"
+        ]
+      },
+      {
+        "dlc": "Natural Disasters",
+        "titles": [
+          "We need snorkels!",
+          "Shake It Up!",
+          "It's heading right for us!",
+          "Drop the Base",
+          "Run, Bambi!",
+          "Thunder and Lightning",
+          "Twist and shout",
+          "What the...?",
+          "Eternal City",
+          "Creator",
+          "We Have A Winner!",
+          "The Underdog"
+        ]
+      },
+      {
+        "dlc": "Mass Transit",
+        "titles": [
+          "Rejoice And Be Ferry",
+          "Ferry Faerie",
+          "Triorail",
+          "Not So Mono",
+          "Clark Cable",
+          "Cables Galore",
+          "Blimp? Blimp.",
+          "Put Some Blimp In Your Blimp",
+          "Combo Breaker!",
+          "Totally In Motion"
+        ]
+      },
+      {
+        "dlc": "Green Cities",
+        "titles": [
+          "Super Self-Sufficient",
+          "I to the T",
+          "Organistic",
+          "Friendly Teaching"
+        ]
+      },
+      {
+        "dlc": "Parklife",
+        "titles": [
+          "The Park To Rule All Parks",
+          "Parking Not Forbidden",
+          "Z00",
+          "Ambulare",
+          "Maintain That Park",
+          "Coaster Tycoon",
+          "Naturally",
+          "Sights To Be Seen"
+        ]
+      },
+      {
+        "dlc": "Industries",
+        "titles": [
+          "Full Capacity",
+          "Serial Investor",
+          "Offshore Assets",
+          "Industry Tycoon",
+          "Postman",
+          "Scaling Up"
+        ]
+      },
+      {
+        "dlc": "Campus",
+        "titles": [
+          "Student Housing Project",
+          "Education Nation",
+          "Distinguished Academics",
+          "Varsity Sports Patron",
+          "Higher Learning",
+          "Academic Scholar",
+          "For For-Profit Education!"
+        ]
+      },
+      {
+        "dlc": "Sunset Harbor",
+        "titles": [
+          "Aquaculture",
+          "Fisher King",
+          "Multidisciplinary Transport Tycoon",
+          "Trolleyface",
+          "World of Rotorcraft",
+          "Come Fly With Me!",
+          "The Waters of Our Lives"
+        ]
+      },
+      {
+        "dlc": "Airports",
+        "titles": [
+          "Airline Tycoon",
+          "Airlifter",
+          "Airport Architect",
+          "Airfield Expertise",
+          "High-cost-carrier"
+        ]
+      },
+      {
+        "dlc": "Plazas & Promenades",
+        "titles": [
+          "Garbage Collection Issues",
+          "The Sweetest City",
+          "Very Focused"
+        ]
+      }
+    ]
+  },
+  "1794680": {
+    "name": "Vampire Survivors",
+    "sections": [
+      {
+        "dlc": "Legacy of the Moonspell",
+        "titles": [
+          "Miang",
+          "Silver Wind",
+          "Menya",
+          "Four Seasons",
+          "Syuuto",
+          "Summon Night",
+          "Babi-Onna",
+          "Mirage Robe",
+          "McCoy-Oni",
+          "108 Bocce",
+          "Megalo Menya",
+          "Megalo Syuuto",
+          "Gav'Et-Oni",
+          "Night Sword",
+          "Muramasa",
+          "Hyper Mt.Moonspell",
+          "Boo Roo Boolle",
+          "Mt.Moonspell Map"
+        ]
+      },
+      {
+        "dlc": "Tides of the Foscari",
+        "titles": [
+          "Eleanor Uziron",
+          "SpellString",
+          "SpellStream",
+          "SpellStrike",
+          "Maruto Cuts",
+          "Eskizzibur",
+          "Keitha Muort",
+          "Flash Arrow",
+          "Millionaire",
+          "Abyss Foscari",
+          "Luminaire Foscari",
+          "Genevieve Gruyère",
+          "Prismatic Missile",
+          "Luminaire",
+          "Shadow Servant",
+          "Ophion",
+          "Je-Ne-Viv",
+          "Happy Birthday",
+          "Rottin'Ghoul",
+          "Hyper Lake Foscari",
+          "Hyper Abyss Foscari",
+          "Lake Foscari Map"
+        ]
+      },
+      {
+        "dlc": "Ante Chamber",
+        "titles": [
+          "EXTRA: Embrace of Gaea",
+          "EXTRA: Westwoods",
+          "EXTRA: Chula-Reh",
+          "EXTRA: Karoma's Mana",
+          "EXTRA: Masquerade",
+          "EXTRA: Magi-Stone",
+          "EXTRA: Kyra-Stones",
+          "EXTRA: XIII - Call of a Mad Moon",
+          "EXTRA: Mazerella",
+          "EXTRA: Chaos Lazulia",
+          "EXTRA: Preserve",
+          "EXTRA: Ammo Appalate",
+          "EXTRA: Zi'Appunta Belpaese",
+          "EXTRA: V - Pale Diamond Incursion",
+          "EXTRA: XVIII - Victorian Horror"
+        ]
+      }
+    ]
+  },
+  "1551360": {
+    "name": "Forza Horizon 5",
+    "sections": [
+      {
+        "dlc": "Hot Wheels",
+        "titles": [
+          "No One Expects the Hot Wheels Expedition",
+          "The Rookie",
+          "Missions!",
+          "Icy Roads Ahead",
+          "Lessons in Hot Wheels History",
+          "Shaken Not Third",
+          "Attracted to Victory",
+          "Pros, No Cons",
+          "More Missions!",
+          "Aquanaut",
+          "Points Mean Prizes",
+          "I'm an Expert Now",
+          "Major in Hot Wheels History",
+          "High Roller",
+          "WORT, WORT, WORT!",
+          "Altitude Quickness",
+          "Over-Qualified",
+          "Supersonic",
+          "Hot Wheels Legend",
+          "Professor of Hot Wheels History",
+          "Fresh Pressed Orange Routes",
+          "Hot Wheels All Star",
+          "Soared and Board",
+          "Gotta Pop 'Em All",
+          "Hot Wheels, Hot Laps",
+          "Missions Complete!",
+          "Beach Bomb"
+        ]
+      },
+      {
+        "dlc": "Rally Adventure",
+        "titles": [
+          "Welcome to Sierra Nueva",
+          "Rouen",
+          "Better Together",
+          "It's Rally Time!",
+          "Road Rally",
+          "In The Still Of The Night",
+          "Pink Slip",
+          "Picking Up The Tab",
+          "Horizon Badlands Champion",
+          "Keep Calm And Rally On",
+          "Course Connoisseur",
+          "Backwards, At Night, In The Rain",
+          "Follow My Lead",
+          "I ain't gonna change",
+          "Completed It Mate",
+          "Smashlicious",
+          "Generating Alternate Smash Flows",
+          "Smashtastic",
+          "Put it on my Smash Drive",
+          "Road Book",
+          "Canyon Master",
+          "That Time of Year",
+          "Unlimited Rally",
+          "Living up to the Rep",
+          "Just Reppin'",
+          "Cash and Rally",
+          "Life Skills"
+        ]
+      }
+    ]
+  },
+  "1293830": {
+    "name": "Forza Horizon 4",
+    "sections": [
+      {
+        "dlc": "Fortune Island",
+        "titles": [
+          "Welcome to Fortune Island",
+          "Made the Cut",
+          "Top 50%",
+          "The Final Twelve",
+          "The Island Conqueror!",
+          "Hunter Gatherer",
+          "Driving Detective",
+          "Get Rich and Drive Tryin'",
+          "Paved with Gold",
+          "Fortune for All",
+          "Seasoned to Victory",
+          "Drift Club Island",
+          "Not Just Straight-line Speed",
+          "Drifters Paradise",
+          "Trailblazing",
+          "In the Zone",
+          "It's a Trap!",
+          "Frequent Flyer",
+          "Better get Kraken",
+          "Wait…how did you do that?",
+          "Full of Zest",
+          "Leviathan Slayer",
+          "The OG",
+          "Exodus of Exocet"
+        ]
+      },
+      {
+        "dlc": "LEGO Speed Champions",
+        "titles": [
+          "Welcome to LEGO® Speed Champions",
+          "Clutch Isn't Just for Cars",
+          "Out-of-Towners",
+          "Master Builder",
+          "75890",
+          "Learning to Fly",
+          "75892",
+          "Speed Champion",
+          "Brick Built",
+          "Scandinavian Brick",
+          "In the Brick of Time",
+          "Attraction to Traction",
+          "Fast Forward",
+          "LEGO® of Your Fears",
+          "Flawless Brickstory",
+          "Eat, Sleep, Race, Repeat",
+          "Winner, Winner, Brick'n Dinner",
+          "Microscale Explorer",
+          "Elementary",
+          "Swamp Gas from a Weather Balloon",
+          "Danish Hasty",
+          "Brick Horsepower",
+          "Mini Adventure",
+          "Smashing",
+          "Eventful",
+          "Seeing Stars",
+          "You're Gonna Need a Bigger Tote",
+          "LEGO® Valley Tour",
+          "Wyldstyle",
+          "Gotta Smash Them All"
+        ]
+      }
+    ]
+  },
+  "728880": {
+    "name": "Overcooked! 2",
+    "sections": [
+      {
+        "dlc": "Surf 'n' Turf",
+        "titles": [
+          "Smoothie Criminal",
+          "Skewer Rat",
+          "Carte Blanched",
+          "Surf 'n' Turf",
+          "You Got Served",
+          "Soaker Cola",
+          "Heat and Greet"
+        ]
+      },
+      {
+        "dlc": "Campfire Cook Off",
+        "titles": [
+          "S'more Than a Feeling",
+          "The Greasy Spoon",
+          "Specials Board",
+          "Cooked Off!",
+          "Full Mashings",
+          "Tree Hater",
+          "Backpack Hijack"
+        ]
+      },
+      {
+        "dlc": "Night of the Hangry Horde",
+        "titles": [
+          "Get Roasted",
+          "Pie Me a River",
+          "Wrap Artist",
+          "Star Braiser",
+          "You Shallot Pass!",
+          "Coal of Duty",
+          "Heads Will Roll"
+        ]
+      },
+      {
+        "dlc": "Carnival of Chaos",
+        "titles": [
+          "Mealer Dealer",
+          "The Breaded Lady",
+          "Big Topping",
+          "Carnival of Chaos",
+          "Fast Foodie",
+          "Cannoned Goods",
+          "Condiment Connoisseur"
+        ]
+      }
+    ]
+  },
+  "1290000": {
+    "name": "PowerWash Simulator",
+    "sections": [
+      {
+        "dlc": "SpongeBob SquarePants Special Pack",
+        "titles": [
+          "Naughty Nautical Neighbors",
+          "Bus is here!",
+          "Employee of the Month",
+          "Feast Your Eyes...",
+          "It's Supposed to be Invisible!",
+          "Mermaidman and Barnacleboy Unite!",
+          "It's not a Boulder, It's a Rock!",
+          "Bucket Sweet Bucket",
+          "I've Come for Your Pickle",
+          "It's Not My Wallet"
+        ]
+      },
+      {
+        "dlc": "Back to the Future Special Pack",
+        "titles": [
+          "Great Scott!",
+          "OUTAGRIME",
+          "Save the Clocktower!",
+          "2015? You Mean We're in the Future?",
+          "Your Future is Whatever You Make it",
+          "88 Miles Per Hour!",
+          "May it Stand for All Time!",
+          "Shark Still Looks Fake",
+          "Back to the Theater",
+          "This is What Makes Time Travel Possible"
+        ]
+      },
+      {
+        "dlc": "Warhammer 40,000 Special Pack",
+        "titles": [
+          "Courage and Honor!",
+          "Eternal Service",
+          "Cadia Stands!",
+          "Sacristan's Duty",
+          "Sanguinius Would Be Proud",
+          "We March for Macragge!",
+          "Degrees of Redemption",
+          "The Emperor Protects",
+          "Astra Militarum's Secret Weapon",
+          "Descend into Shadow, Rise into Light"
+        ]
+      },
+      {
+        "dlc": "Alice's Adventures Special Pack",
+        "titles": [
+          "I Really Must be Getting Home",
+          "Like a Tea Tray in the Sky",
+          "Metamorphosis",
+          "Oh My Ears and Whiskers!",
+          "The Rabbit Sends in a Little Bill",
+          "Who Stole the Tarts?",
+          "A Mad Tea-Party",
+          "Advice from a Caterpillar",
+          "Down the Rabbit-Hole",
+          "Such a Curious Croquet-Ground"
+        ]
+      },
+      {
+        "dlc": "Shrek Special Pack",
+        "titles": [
+          "A Sacrifice I am Willing to Make",
+          "Honeymoon!? With Whom?",
+          "Get Out Of My Swamp!",
+          "Working Hard or Hardly Working?",
+          "That'll do, Donkey",
+          "Somebody Once Told Me...",
+          "Welcome to Duloc...",
+          "Are We There Yet?",
+          "Look At Me Shrek, I'm Trotting",
+          "Like That's Ever Gonna Happen"
+        ]
+      },
+      {
+        "dlc": "Wallace & Gromit Special Pack",
+        "titles": [
+          "Home Sweet Home",
+          "Right house proud",
+          "All knitted up!",
+          "Now we-re motoring!",
+          "We have Touchdown",
+          "All aboard!",
+          "Baaath time!",
+          "Pond possession!",
+          "Squeaky-clean strides!",
+          "The Art of Cleaning"
+        ]
+      }
+    ]
+  },
+  "265930": {
+    "name": "Goat Simulator",
+    "sections": [
+      {
+        "dlc": "Goat MMO Simulator",
+        "titles": [
+          "Better than Warlords of Dredmor",
+          "Butthurt",
+          "Sällskapsresan",
+          "Steve's Quest",
+          "BFF",
+          "Jousting Goat",
+          "Mermaid Goat",
+          "Wheel Goat",
+          "Old Goat",
+          "ExcaliGoat",
+          "Jörgen",
+          "Gravity Goat",
+          "Not again...",
+          "Boat ride",
+          "Music Non Stop",
+          "Elfstreet Boys",
+          "Voluntary QA",
+          "One man, two shots and a religion",
+          "An Unnecessary Journey",
+          "Steal the show",
+          "Goatta catch 'em all!",
+          "Malleus Maleficarum",
+          "Love or Hate?",
+          "The Icelandic Experience"
+        ]
+      },
+      {
+        "dlc": "GoatZ",
+        "titles": [
+          "The goa'th amendment",
+          "Survivalist",
+          "Survive for your life",
+          "Shattered dreams",
+          "Zombie slayer",
+          "Don't starve",
+          "Hang tight",
+          "Too much fun",
+          "Goat from above",
+          "Look at it go!",
+          "I Am Goat",
+          "Big in japan",
+          "Masterchef",
+          "A new challenger has appeared",
+          "Warm bath",
+          "Hoarder"
+        ]
+      },
+      {
+        "dlc": "PAYDAY",
+        "titles": [
+          "The Big Score",
+          "What's the count?",
+          "Retirement",
+          "Rocket League",
+          "Le Voyage Dans la Lune.",
+          "Itsamee!",
+          "Suppress the Suppressor",
+          "Plentiful masquerade",
+          "The Song of my People",
+          "Bounce it!",
+          "The Cow Whisperer",
+          "You raise me up!",
+          "Fifty Shades of NPC",
+          "Camel Cavalry",
+          "Goatipede",
+          "Goatfellas",
+          "Dastardly",
+          "Goat Theft Auto"
+        ]
+      },
+      {
+        "dlc": "Waste of Space",
+        "titles": [
+          "Use the sword, goat",
+          "Be not afreight",
+          "Ruler of the seven skies",
+          "Bacon marauder",
+          "Miner inconvenience",
+          "What came first? The alien or the egg?",
+          "The puke machine",
+          "Sweet collection!",
+          "Wow is that a limited edition?",
+          "NERD!",
+          "Gather $1000000",
+          "Captain industry",
+          "My little brony",
+          "Testaholic",
+          "It's working... IT'S WORKING!",
+          "Fund this!",
+          "splishy splashy wibbly wobbly timey wimey",
+          "Ready for the grill",
+          "The world is your canvas",
+          "Spend money to make money",
+          "That's Fedorable"
+        ]
+      }
+    ]
+  },
+  "534550": {
+    "name": "Guacamelee! 2",
+    "sections": [
+      {
+        "dlc": "Three Enemigos Character Pack",
+        "titles": [
+          "+ Cool Cat Counter Attack ('Enemigos' Character Pack)",
+          "+ Welcome to MY World ('Enemigos' Character Pack)",
+          "+ Steal the Show ('Enemigos' Character Pack)",
+          "+ Jaguar's Redemption ('Enemigos' Character Pack)",
+          "+ Body Builder ('Enemigos' Character Pack)"
+        ]
+      },
+      {
+        "dlc": "The Proving Grounds",
+        "titles": [
+          "++ Bronze Champion (The Proving Grounds)",
+          "++ Silver Champion (The Proving Grounds)",
+          "++ Let Sleeping Gods Lie (The Proving Grounds)",
+          "++ Salvador's Sister Act (The Proving Grounds)",
+          "++ Slippery Snake (The Proving Grounds)",
+          "++ Explosion Therapy (The Proving Grounds)",
+          "++ Snake Temple Throwdown (The Proving Grounds)"
+        ]
+      }
+    ]
+  },
+  "477160": {
+    "name": "Human Fall Flat",
+    "sections": [
+      {
+        "dlc": "Dark",
+        "titles": [
+          "It's Alive!",
+          "Planks? No Thanks!",
+          "Tick Tock",
+          "Fry Me to the Moon"
+        ]
+      },
+      {
+        "dlc": "Steam",
+        "titles": [
+          "Under Pressure",
+          "Whoops!",
+          "Walk the Plank",
+          "Get Dizzy"
+        ]
+      },
+      {
+        "dlc": "Ice",
+        "titles": [
+          "Avalanche",
+          "No Ice Ice Baby",
+          "Tricky",
+          "Taking the Piste"
+        ]
+      },
+      {
+        "dlc": "Thermal",
+        "titles": [
+          "Wrapped Up",
+          "Pay Day",
+          "Hook, Line and Jumper",
+          "Amped!"
+        ]
+      },
+      {
+        "dlc": "Factory",
+        "titles": [
+          "The Foreman",
+          "Radio Silence",
+          "After Hours",
+          "How to get Fired!"
+        ]
+      },
+      {
+        "dlc": "Golf",
+        "titles": [
+          "Hole in One",
+          "Birdie",
+          "Bogey (1 Over Par)",
+          "Mulligan"
+        ]
+      },
+      {
+        "dlc": "City",
+        "titles": [
+          "Sports Fan",
+          "Tip-Top Ten Pin",
+          "Hitchhiker",
+          "Temper Tantrum"
+        ]
+      },
+      {
+        "dlc": "Forest",
+        "titles": [
+          "Wrong Turn",
+          "Toasty",
+          "Wrecking Crew",
+          "On Thin Ice"
+        ]
+      },
+      {
+        "dlc": "Laboratory",
+        "titles": [
+          "KABOOM!",
+          "Cast it into the fire",
+          "Overachiever",
+          "Bullseye"
+        ]
+      },
+      {
+        "dlc": "Lumber",
+        "titles": [
+          "The Great Outdoors",
+          "Lights out",
+          "Bedwetter",
+          "Safety first"
+        ]
+      },
+      {
+        "dlc": "Red Rock",
+        "titles": [
+          "Currently Attractive",
+          "Pipe dream",
+          "Pretty fly for a cacti",
+          "Don't blame it on the sunshine"
+        ]
+      },
+      {
+        "dlc": "Tower",
+        "titles": [
+          "Just walked in",
+          "Out of the orbinary",
+          "Time saver",
+          "Foot in the door"
+        ]
+      },
+      {
+        "dlc": "Miniature",
+        "titles": [
+          "Small fish, big pond",
+          "Top Shelf",
+          "Spotless clean",
+          "The floor is lava"
+        ]
+      },
+      {
+        "dlc": "Copper World",
+        "titles": [
+          "Cu later",
+          "Loose change",
+          "Square peg in a round hole",
+          "Unlimited Power!"
+        ]
+      },
+      {
+        "dlc": "Underwater",
+        "titles": [
+          "Explorer of the Deep",
+          "Subpar parking job",
+          "Cove-r up!",
+          "Improvised Exploration Device"
+        ]
+      }
+    ]
+  }
+}
